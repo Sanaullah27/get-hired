@@ -1227,6 +1227,75 @@
       "sourceType": "official"
     },
     {
+      "id": "bzu-2026-12-assistant-professors-bs19",
+      "title": "Assistant Professor (BS-19), 16 disciplines",
+      "organization": "Bahauddin Zakariya University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Multan",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": 16,
+      "salary": "BS-19",
+      "description": "Posts across arts, management, engineering, health, agriculture and social sciences, some at the Lodhran sub-campus. A PhD needs no experience; only fine arts and architecture also accept other degrees with experience. Fee Rs 4,000 per post.",
+      "posted": "2026-12-24",
+      "deadline": "2027-02-15",
+      "applyUrl": "https://bzu.edu.pk/news.php?newsID=1541",
+      "sourceName": "Bahauddin Zakariya University",
+      "sourceType": "official"
+    },
+    {
+      "id": "bzu-2026-12-business-development-officer",
+      "title": "Business Development Officer",
+      "organization": "Bahauddin Zakariya University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Multan",
+      "field": "Business & Management",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 1,
+      "salary": "Rs 105,000 per month",
+      "description": "Post in the Business Incubation Centre for applicants aged 25 to 35. Needs a 16-year degree with 3 to 5 years of experience, or an MS/MPhil with 2 years, including 1 year in an incubation centre.",
+      "posted": "2026-12-24",
+      "deadline": "2027-02-15",
+      "applyUrl": "https://bzu.edu.pk/news.php?newsID=1540",
+      "sourceName": "Bahauddin Zakariya University",
+      "sourceType": "official"
+    },
+    {
+      "id": "bzu-2026-12-lecturers-bs18",
+      "title": "Lecturer (BS-18), 14 departments",
+      "organization": "Bahauddin Zakariya University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Multan",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": 16,
+      "salary": "BS-18",
+      "description": "Contract lecturer posts in pharmacy, cyber security, computing, management, economics, psychology and other subjects. Needs a first-class MS/MPhil (18 years of education) in the subject; apply online, then post hard copies. Fee Rs 3,000 per post.",
+      "posted": "2026-12-24",
+      "deadline": "2027-02-15",
+      "applyUrl": "https://bzu.edu.pk/news.php?newsID=1540",
+      "sourceName": "Bahauddin Zakariya University",
+      "sourceType": "official"
+    },
+    {
       "id": "pjp-office-assistant-document-validation",
       "title": "Office Assistant (Document Validation)",
       "organization": "Punjab Government Servants Benevolent Fund",
@@ -1319,6 +1388,29 @@
       "sourceType": "official"
     },
     {
+      "id": "fuuast-isb-2026-12-assistant-associate-professor",
+      "title": "Assistant and Associate Professor (Contract)",
+      "organization": "Federal Urdu University of Arts, Science & Technology",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "MPhil / PhD",
+      "experience": "3-5 years",
+      "positions": null,
+      "salary": null,
+      "description": "Associate Professor in pharmacy and Assistant Professors in international relations and mass communication for Spring 2027. Eligibility follows HEC criteria.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://www.fuuastisb.edu.pk/Notifications/Faculty%20Required%20sp27.png",
+      "sourceName": "Federal Urdu University of Arts, Science & Technology",
+      "sourceType": "official"
+    },
+    {
       "id": "njp-10857-dho-isb-fog-machine-operator",
       "title": "Fog Machine Operator (BPS-5)",
       "organization": "District Health Office (DHO) Islamabad",
@@ -1388,6 +1480,29 @@
       "sourceType": "official"
     },
     {
+      "id": "fuuast-isb-2026-12-lab-instructor",
+      "title": "Lab Instructor (Contract)",
+      "organization": "Federal Urdu University of Arts, Science & Technology",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "IT & Software",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lab instructor posts in software engineering, artificial intelligence and computer science for the Spring 2027 semester. Open to BS graduates in the relevant subject.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://www.fuuastisb.edu.pk/Notifications/Faculty%20Required%20sp27.png",
+      "sourceName": "Federal Urdu University of Arts, Science & Technology",
+      "sourceType": "official"
+    },
+    {
       "id": "njp-10856-dho-isb-lady-health-worker",
       "title": "Lady Health Worker (BPS-5)",
       "organization": "District Health Office (DHO) Islamabad",
@@ -1408,6 +1523,29 @@
       "deadline": "2027-01-06",
       "applyUrl": "https://www.njp.gov.pk/jobs/10856",
       "sourceName": "National Jobs Portal",
+      "sourceType": "official"
+    },
+    {
+      "id": "fuuast-isb-2026-12-lecturers",
+      "title": "Lecturer (Contract, Spring 2027)",
+      "organization": "Federal Urdu University of Arts, Science & Technology",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "MPhil / PhD",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturers in software engineering, AI, computer science, English, mass communication, international relations, pharmacy, maths, Islamiat and statistics. Needs an MS/MPhil and 2 years of graduate-level experience.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://www.fuuastisb.edu.pk/Notifications/Faculty%20Required%20sp27.png",
+      "sourceName": "Federal Urdu University of Arts, Science & Technology",
       "sourceType": "official"
     },
     {
@@ -4019,6 +4157,29 @@
       "sourceType": "portal"
     },
     {
+      "id": "lums-2026-12-accountant-ncbc",
+      "title": "Accountant, National Center in Big Data and Cloud Computing",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Banking & Finance",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Handles project accounts and procurement under government and donor rules. Needs a 16-year degree in accounting, finance or business; 1 to 2 years of experience preferred.",
+      "posted": null,
+      "deadline": "2027-01-13",
+      "applyUrl": "https://hr.lums.edu.pk/node/31783",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
       "id": "aiou-2026-12-assistant-director-it",
       "title": "Assistant Director - IT (BPS-17)",
       "organization": "Allama Iqbal Open University",
@@ -4039,6 +4200,29 @@
       "deadline": "2027-01-07",
       "applyUrl": "https://www.aiou.edu.pk/jobs",
       "sourceName": "Allama Iqbal Open University",
+      "sourceType": "official"
+    },
+    {
+      "id": "lums-2026-12-assistant-professor-educational-psychology",
+      "title": "Assistant Professor, Educational Psychology",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Faculty post at the School of Education. Needs a doctorate, or a supervisor's letter confirming the defence date, and evidence of research.",
+      "posted": null,
+      "deadline": "2027-01-15",
+      "applyUrl": "https://hr.lums.edu.pk/node/31481",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
       "sourceType": "official"
     },
     {
@@ -4158,6 +4342,52 @@
       "sourceType": "official"
     },
     {
+      "id": "iba-khi-2026-12-executive-cdc",
+      "title": "Executive, Career Development Center",
+      "organization": "Institute of Business Administration (IBA)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Business & Management",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Helps run employer engagement, internships and placement activities. Asks for about 1 year of experience but says fresh graduates are encouraged to apply. Closes 31 December.",
+      "posted": null,
+      "deadline": "2026-12-31",
+      "applyUrl": "https://careers.iba.edu.pk/",
+      "sourceName": "Institute of Business Administration (IBA)",
+      "sourceType": "official"
+    },
+    {
+      "id": "sbkwu-2026-12-faculty-quetta",
+      "title": "Female Faculty (Assistant Professor to Professor)",
+      "organization": "Sardar Bahadur Khan Women's University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Balochistan"
+      ],
+      "city": "Quetta",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "BS-19 to BS-21",
+      "description": "Regular teaching posts for women at the Quetta campus in science, management, computing, social science and health subjects. Qualifications and experience follow HEC criteria; age limit 50 for Assistant Professor and 55 for higher ranks.",
+      "posted": null,
+      "deadline": "2027-02-15",
+      "applyUrl": "http://www.sbkwu.edu.pk/wp-content/uploads/2026/12/SBK-jobs-Advertisement-Faculty-2026-1.pdf",
+      "sourceName": "Sardar Bahadur Khan Women's University",
+      "sourceType": "official"
+    },
+    {
       "id": "alfalah-internship-persons-with-disabilities",
       "title": "Internship for Persons with Disabilities (PWDs)",
       "organization": "Bank Alfalah",
@@ -4250,6 +4480,29 @@
       "sourceType": "official"
     },
     {
+      "id": "lums-2026-12-programme-coordination-associate-law",
+      "title": "Programme Coordination Associate (Law School)",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Supports the undergraduate law programme with course planning, exams and student records. Needs a bachelor's degree and 1 to 2 years in academic administration.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://careers.lums.edu.pk/application/job.php?JOB_POSTING_ID=pOTCaD141hAw-7pBoGUgc_aSTyODhROi7outZxuF2lA",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
       "id": "aiou-2026-12-research-assistant-digital-finance",
       "title": "Research Assistant (Digital Finance Research Project)",
       "organization": "Allama Iqbal Open University",
@@ -4270,6 +4523,98 @@
       "deadline": "2026-12-31",
       "applyUrl": "https://www.aiou.edu.pk/sites/default/files/2026-12/Research%20Assistant%20Project%20Post_03122026.pdf",
       "sourceName": "Allama Iqbal Open University",
+      "sourceType": "official"
+    },
+    {
+      "id": "lums-2026-12-research-assistant-mhrc",
+      "title": "Research Assistant (Economics)",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Social Sciences",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Research support for an impact study of rural water and sanitation in Punjab, including surveys and data analysis. Economics graduates, including fresh ones. Closes 31 December.",
+      "posted": null,
+      "deadline": "2026-12-31",
+      "applyUrl": "https://hr.lums.edu.pk/node/31493",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
+      "id": "iba-khi-2026-12-senior-executive-finance-sbs",
+      "title": "Senior Executive, Finance (School of Business Studies)",
+      "organization": "Institute of Business Administration (IBA)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Business & Management",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Academic programme coordination and administration role in the business school. Needs a bachelor's degree and at least 2 years of relevant experience.",
+      "posted": null,
+      "deadline": "2027-01-03",
+      "applyUrl": "https://careers.iba.edu.pk/",
+      "sourceName": "Institute of Business Administration (IBA)",
+      "sourceType": "official"
+    },
+    {
+      "id": "iba-khi-2026-12-senior-executive-international",
+      "title": "Senior Executive, International Engagement",
+      "organization": "Institute of Business Administration (IBA)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": null,
+      "salary": null,
+      "description": "Works on international programmes and student recruitment. Needs a bachelor's degree and 3 to 5 years of experience.",
+      "posted": null,
+      "deadline": "2027-01-05",
+      "applyUrl": "https://careers.iba.edu.pk/",
+      "sourceName": "Institute of Business Administration (IBA)",
+      "sourceType": "official"
+    },
+    {
+      "id": "iba-khi-2026-12-senior-executive-sports",
+      "title": "Senior Executive, Sports and Community Engagement",
+      "organization": "Institute of Business Administration (IBA)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": null,
+      "salary": null,
+      "description": "Manages sports programmes, facilities and events. Needs at least 14 years of education and 3 to 5 years of sports administration experience.",
+      "posted": null,
+      "deadline": "2027-01-05",
+      "applyUrl": "https://careers.iba.edu.pk/",
+      "sourceName": "Institute of Business Administration (IBA)",
       "sourceType": "official"
     },
     {
@@ -4297,6 +4642,75 @@
       "sourceType": "official"
     },
     {
+      "id": "lums-2026-12-talent-acquisition-associate",
+      "title": "Talent Acquisition Associate/Specialist",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Business & Management",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Contract recruitment role in the HR office, handling hiring from job description to onboarding. Needs a degree in HR, business or psychology and at least 1 year of recruitment experience.",
+      "posted": null,
+      "deadline": "2027-01-07",
+      "applyUrl": "https://careers.lums.edu.pk/application/job.php?JOB_POSTING_ID=dx4m8M_egVbQ323nRpbYpX2Prw5Xb_iO63sUgShf8pI",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
+      "id": "lums-2026-12-teaching-fellow-chemical-engineering",
+      "title": "Teaching Fellow, Chemical Engineering",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Teaching and lab role for undergraduate chemical engineering courses. Needs an MS in Chemical Engineering; applications go by email.",
+      "posted": null,
+      "deadline": "2027-01-03",
+      "applyUrl": "https://hr.lums.edu.pk/node/31697",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
+      "id": "lums-2026-12-teaching-fellow-educational-psychology",
+      "title": "Teaching Fellow, Educational Psychology",
+      "organization": "LUMS (Lahore University of Management Sciences)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Education & Teaching",
+      "jobType": "Fellowship",
+      "education": "Master's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Teaches undergraduate courses at the School of Education. Needs a master's degree in psychology, education or a close field, completed by February 2027.",
+      "posted": null,
+      "deadline": "2027-01-15",
+      "applyUrl": "https://hr.lums.edu.pk/node/31484",
+      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
       "id": "folio3-trainee-functional-consultant-dynamics",
       "title": "Trainee Functional Consultant - Dynamics",
       "organization": "Folio3",
@@ -4317,6 +4731,29 @@
       "deadline": null,
       "applyUrl": "https://www.folio3.com/careers/trainee-functional-consultant-dynamics",
       "sourceName": "Folio3 Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "sau-2026-12-visiting-faculty",
+      "title": "Visiting Faculty, First Semester 2027",
+      "organization": "Sindh Agriculture University, Tandojam",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Tando Jam",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "Rs 1,200 to 1,800 per hour",
+      "description": "Part-time teaching in agriculture, veterinary, computing, languages and other subjects at Tandojam and Khairpur Mirs. Normally needs an MS/MPhil or PhD; apply online. Closes 31 December.",
+      "posted": null,
+      "deadline": "2026-12-31",
+      "applyUrl": "https://jobs.sau.edu.pk/jobs",
+      "sourceName": "Sindh Agriculture University, Tandojam",
       "sourceType": "official"
     }
   ]
