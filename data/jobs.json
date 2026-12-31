@@ -2,6 +2,29 @@
   "lastUpdated": "2026-12-31",
   "jobs": [
     {
+      "id": "njp-10871-exim-bank-officer-e-office",
+      "title": "Officer E-Office",
+      "organization": "EXIM Bank of Pakistan",
+      "recruiter": "NJP",
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": "OG-III",
+      "description": "Runs the state export-import bank's electronic office and document workflow system. Needs a bachelor's in business, IT or computing and at least 2 years of E-Office or document management work; age up to 55.",
+      "posted": "2026-12-31",
+      "deadline": "2027-01-14",
+      "applyUrl": "https://www.njp.gov.pk/jobs/10871",
+      "sourceName": "National Jobs Portal",
+      "sourceType": "official"
+    },
+    {
       "id": "brightspyre-2026-12-regional-coordinator-di-khan",
       "title": "Regional Coordinator",
       "organization": "Confidential NGO (advertised via BrightSpyre)",
@@ -25,6 +48,29 @@
       "sourceType": "portal"
     },
     {
+      "id": "ke-2026-12-am-branch-network-operations",
+      "title": "Assistant Manager Branch Network and Operations",
+      "organization": "K-Electric",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": null,
+      "salary": null,
+      "description": "Designs and supports K-Electric's branch office networks. Needs a bachelor's in computer science or IT, 4-6 years in IT including network and security work, and Cisco or Huawei certifications.",
+      "posted": "2026-12-30",
+      "deadline": null,
+      "applyUrl": "https://careers.ke.com.pk/job/Karachi-Assistant-Manager-Branch-Network-and-Operations/1381169957/",
+      "sourceName": "K-Electric Careers",
+      "sourceType": "official"
+    },
+    {
       "id": "ke-2026-12-assistant-manager-cyber-security",
       "title": "Assistant Manager Cyber Security",
       "organization": "K-Electric",
@@ -44,6 +90,29 @@
       "posted": "2026-12-30",
       "deadline": null,
       "applyUrl": "https://careers.ke.com.pk/job/Karachi-Assistant-Manager-Cyber-Security/1381169457/",
+      "sourceName": "K-Electric Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "ke-2026-12-am-cyber-security-ops-monitoring",
+      "title": "Assistant Manager Cyber Security (Ops & Mon)",
+      "organization": "K-Electric",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Helps run K-Electric's round-the-clock security operations centre. Needs a bachelor's in computer science or cybersecurity and at least 1 year in cyber security.",
+      "posted": "2026-12-30",
+      "deadline": null,
+      "applyUrl": "https://careers.ke.com.pk/job/Karachi-Assistant-Manager-Cyber-Security-%28Ops-&-Mon%29/1381168957/",
       "sourceName": "K-Electric Careers",
       "sourceType": "official"
     },
@@ -881,6 +950,52 @@
       "sourceType": "portal"
     },
     {
+      "id": "etea-920-assistant-swu",
+      "title": "Assistant (BPS-16)",
+      "organization": "District Judiciary South Waziristan Upper",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-16",
+      "description": "District court office post for male graduates in any discipline. Only for permanent residents with South Waziristan Upper domicile, age 18-30; ETEA screening test.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-25",
+      "applyUrl": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-920-computer-operator-swu",
+      "title": "Computer Operator (BPS-16)",
+      "organization": "District Judiciary South Waziristan Upper",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-16",
+      "description": "Court computer post for male candidates with BCS, BIT, MSc computer science or equivalent and 40 wpm typing. Only for permanent residents with South Waziristan Upper domicile, age 18-30; ETEA screening test.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-25",
+      "applyUrl": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
       "id": "etea-922-family-welfare-worker-population-welfare",
       "title": "Family Welfare Worker (BS-09)",
       "organization": "Directorate General Population Welfare, Khyber Pakhtunkhwa",
@@ -900,6 +1015,29 @@
       "posted": "2026-12-25",
       "deadline": "2027-01-15",
       "applyUrl": "https://etea.online/advertisement/922_dg_population_2026.jpeg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-920-junior-clerk-swu",
+      "title": "Junior Clerk (BPS-11)",
+      "organization": "District Judiciary South Waziristan Upper",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Matric",
+      "experience": "Fresh",
+      "positions": 16,
+      "salary": "BPS-11",
+      "description": "Sixteen court clerk, copy clerk and record clerk posts, two of them under the women's quota. Needs Matric and 30 wpm English typing. Only for permanent residents with South Waziristan Upper domicile, age 18-30; ETEA screening test.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-25",
+      "applyUrl": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
       "sourceName": "ETEA",
       "sourceType": "official"
     },
@@ -974,6 +1112,52 @@
       "sourceType": "portal"
     },
     {
+      "id": "etea-921-process-server-swu",
+      "title": "Process Server (BPS-05)",
+      "organization": "District Judiciary South Waziristan Upper (Senior Civil Judge)",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Law & Judiciary",
+      "jobType": "Job",
+      "education": "Matric",
+      "experience": "Fresh",
+      "positions": 6,
+      "salary": "BPS-05",
+      "description": "Six court posts delivering summons and notices for men with Matric and South Waziristan Upper domicile, age 18-30. ETEA screening test.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-25",
+      "applyUrl": "https://etea.online/advertisement/921_senion_south_wazir_upper_2026.jpeg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-920-senior-scale-stenographer-swu",
+      "title": "Senior Scale Stenographer (BPS-16)",
+      "organization": "District Judiciary South Waziristan Upper",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": "BPS-16",
+      "description": "Shorthand and typing post in the district courts for male graduates with 100 wpm shorthand and 50 wpm English typing. Only for permanent residents with South Waziristan Upper domicile, age 18-30; ETEA screening test.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-25",
+      "applyUrl": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
       "id": "etea-922-statistical-assistant-population-welfare",
       "title": "Statistical Assistant (BS-12)",
       "organization": "Directorate General Population Welfare, Khyber Pakhtunkhwa",
@@ -993,6 +1177,29 @@
       "posted": "2026-12-25",
       "deadline": "2027-01-15",
       "applyUrl": "https://etea.online/advertisement/922_dg_population_2026.jpeg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-920-steno-typist-swu",
+      "title": "Steno Typist (BPS-14)",
+      "organization": "District Judiciary South Waziristan Upper",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": 4,
+      "salary": "BPS-14",
+      "description": "Court typing post for male candidates with Intermediate, 50 wpm shorthand and 35 wpm English typing. Only for permanent residents with South Waziristan Upper domicile, age 18-30; ETEA screening test.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-25",
+      "applyUrl": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
       "sourceName": "ETEA",
       "sourceType": "official"
     },
@@ -2033,6 +2240,29 @@
       "sourceType": "official"
     },
     {
+      "id": "mti-abbottabad-demonstrator-dentistry-2026-12",
+      "title": "Demonstrator / Lecturer Dentistry (IPS-5)",
+      "organization": "MTI Ayub College of Dentistry, Abbottabad",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Abbottabad",
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 3,
+      "salary": "IPS-5",
+      "description": "Contract teaching posts for PMDC-registered BDS graduates up to age 40, open to all Pakistan. Apply online and send the hard copy by courier before office hours end on 1 January; postgraduate trainees cannot apply.",
+      "posted": "2026-12-18",
+      "deadline": "2027-01-01",
+      "applyUrl": "https://etea.online/advertisement/918_37bf5f40ac3c2dfaa1f406e675a2052c.pdf",
+      "sourceName": "MTI Ayub Medical College advert",
+      "sourceType": "official"
+    },
+    {
       "id": "njp-10836-mopd-driver-dispatch-rider",
       "title": "Driver / Dispatch Rider (PPS-2)",
       "organization": "Ministry of Planning, Development & Special Initiatives",
@@ -2751,6 +2981,29 @@
       "sourceType": "official"
     },
     {
+      "id": "etea-917-junior-clerk-kohistan-lower",
+      "title": "Junior Clerk (BPS-11)",
+      "organization": "District Judiciary Lower Kohistan",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Matric",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": "BPS-11",
+      "description": "District court clerk post for Lower Kohistan domicile holders aged 18-30 with Matric and 30 wpm typing. ETEA screening test.",
+      "posted": "2026-12-15",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://etea.online/advertisement/917_district_session_kohstan_2026.jpg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
       "id": "mukins-2026-12-lady-health-visitors-kp",
       "title": "Lady Health Visitors / Community Midwives - Khyber Pakhtunkhwa",
       "organization": "Mukins",
@@ -2842,6 +3095,29 @@
       "deadline": null,
       "applyUrl": "https://job-boards.greenhouse.io/gomotive/jobs/8921183002",
       "sourceName": "Motive Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-917-steno-typist-kohistan-lower",
+      "title": "Steno Typist (BPS-14)",
+      "organization": "District Judiciary Lower Kohistan",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-14",
+      "description": "District court typing post for Lower Kohistan domicile holders aged 18-30 with Intermediate, 50 wpm shorthand and 35 wpm typing. ETEA screening test.",
+      "posted": "2026-12-15",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://etea.online/advertisement/917_district_session_kohstan_2026.jpg",
+      "sourceName": "ETEA",
       "sourceType": "official"
     },
     {
@@ -3351,6 +3627,144 @@
       "sourceType": "official"
     },
     {
+      "id": "etea-911-assistant-tank",
+      "title": "Assistant (BPS-16)",
+      "organization": "District Judiciary Tank",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Tank",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": "BPS-16",
+      "description": "District court office post for graduates with Tank district domicile, age 18-30. ETEA screening test.",
+      "posted": "2026-12-08",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://etea.online/advertisement/911_district_judge_tank_2026.jpg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-911-computer-operator-tank",
+      "title": "Computer Operator (BPS-16)",
+      "organization": "District Judiciary Tank",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Tank",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-16",
+      "description": "Court computer posts for Tank domicile holders with BCS, BIT, MSc computer science or equivalent, age 18-30. One post is under the women's quota.",
+      "posted": "2026-12-08",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://etea.online/advertisement/911_district_judge_tank_2026.jpg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
+      "id": "tcf-2026-12-primary-principal-eimanabad",
+      "title": "Primary School Principal (Female) - Eimanabad",
+      "organization": "The Citizens Foundation (TCF)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Gujranwala",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Leads a TCF primary school. Open to women graduates aged 23-45 with about 2 years of teaching or 1 year of school leadership or management experience; local residents are preferred.",
+      "posted": "2026-12-08",
+      "deadline": null,
+      "applyUrl": "https://careers.tcf.org.pk/job/primary-school-principal-morning-eimanabad/",
+      "sourceName": "The Citizens Foundation Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "tcf-2026-12-primary-principal-sarai-mughal",
+      "title": "Primary School Principal (Female) - Sarai Mughal",
+      "organization": "The Citizens Foundation (TCF)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Kasur",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Leads a TCF primary school. Open to women graduates aged 23-45 with about 2 years of teaching or 1 year of school leadership or management experience; local residents are preferred.",
+      "posted": "2026-12-08",
+      "deadline": "2027-01-07",
+      "applyUrl": "https://careers.tcf.org.pk/job/primary-school-principal-sarai-mughal-near-gt-road-lala-musa/",
+      "sourceName": "The Citizens Foundation Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "tcf-2026-12-primary-principal-thikriyan",
+      "title": "Primary School Principal (Female) - Thikriyan, near Lala Musa",
+      "organization": "The Citizens Foundation (TCF)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Gujranwala",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Leads a TCF primary school. Open to women graduates aged 23-45 with about 2 years of teaching or 1 year of school leadership or management experience; local residents are preferred.",
+      "posted": "2026-12-08",
+      "deadline": null,
+      "applyUrl": "https://careers.tcf.org.pk/job/16-18/",
+      "sourceName": "The Citizens Foundation Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "etea-911-steno-typist-tank",
+      "title": "Steno Typist (BPS-14)",
+      "organization": "District Judiciary Tank",
+      "recruiter": "ETEA",
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Tank",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": 4,
+      "salary": "BPS-14",
+      "description": "Court typing posts for Tank domicile holders aged 18-30 with Intermediate, 50 wpm shorthand and 35 wpm typing.",
+      "posted": "2026-12-08",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://etea.online/advertisement/911_district_judge_tank_2026.jpg",
+      "sourceName": "ETEA",
+      "sourceType": "official"
+    },
+    {
       "id": "normeca-2026-12-family-doctor-umerkot",
       "title": "Family Doctor - Umerkot, Sindh",
       "organization": "Normeca International",
@@ -3580,6 +3994,29 @@
       "applyUrl": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Islamabad-Pakistan/Workday-Integrations-and-Security-Analyst_JR00006276-1",
       "sourceName": "IRC Careers",
       "sourceType": "official"
+    },
+    {
+      "id": "mustakbil-1437583-sirajdin-sales-marketing-intern",
+      "title": "Sales & Marketing Intern (Fresh Graduates)",
+      "organization": "Siraj Din Energy Pvt. Ltd.",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Marketing & Sales",
+      "jobType": "Internship",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 3,
+      "salary": "PKR 15,000-30,000 a month",
+      "description": "Paid on-site internship in sales and business development for fresh graduates or people with up to 1 year of experience, with a chance of a permanent job afterwards.",
+      "posted": "2026-11-08",
+      "deadline": "2027-02-08",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1437583",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
     },
     {
       "id": "aiou-2026-12-assistant-director-it",
