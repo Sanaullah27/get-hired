@@ -1,14 +1,14 @@
 # How the job data is researched and updated
 
-This file is the instruction set for every data update (run Monday, Wednesday and Friday afternoon, Pakistan time).
+This file is the instruction set for every data update (run Monday, Tuesday, Wednesday, Friday and Sunday afternoon, Pakistan time).
 All jobs live in `data/jobs.json`. The checker (run with `--fix`) copies them into the `job-data` block of `index.html`, which is what visitors load. Never edit that block by hand.
 
 ## Two runs
 
-The work is split so that every source gets proper time. Both runs happen on Monday, Wednesday and Friday, Pakistan time.
+The work is split so that every source gets proper time. Both runs happen on Monday, Tuesday, Wednesday, Friday and Sunday, Pakistan time.
 
 - **Main run (3:00 PM):** everything under "Sources to check on every run" except universities.
-- **University run (4:30 PM):** only the universities in `data/universities.json`, one third of the list per day, so each one is checked once a week. See "Universities".
+- **University run (4:30 PM):** only the universities in `data/universities.json`, one fifth of the list per day, so each one is checked once a week. See "Universities".
 
 If your instructions do not say "university run", you are the main run. Each run follows the routine below for its own part. Pull the latest `main` before starting and again before pushing.
 
@@ -73,9 +73,9 @@ If your instructions do not say "university run", you are the main run. Each run
 
 ## Universities
 
-`data/universities.json` holds every university and degree-awarding institute recognised by the Higher Education Commission, with its province, city, website and check day (`Mon`, `Wed` or `Fri`).
+`data/universities.json` holds every university and degree-awarding institute recognised by the Higher Education Commission, with its province, city, website and check day (`Mon`, `Tue`, `Wed`, `Fri` or `Sun`).
 
-1. Run `node scripts/check-universities.mjs Mon 0 32`, then `32 64` and `64 96` (use today's day). It opens each website, finds its jobs page and prints anything that looks like an advert.
+1. Run `node scripts/check-universities.mjs Mon 0 30`, then `30 60` (use today's day). It opens each website, finds its jobs page and prints anything that looks like an advert.
 2. Open every promising advert and check the date, the posts and the closing date. Many university pages keep old adverts online.
 3. For universities with no website listed, no jobs link or a site that did not open, run a web search such as `"University of Loralai" jobs 2027 advertisement`.
 4. List teaching, research, administrative and internship posts, with `applyUrl` on the university's own site. Public universities are `Government`; private ones are `Private`.

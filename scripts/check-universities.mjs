@@ -1,5 +1,5 @@
 // Opens the websites in data/universities.json and prints what their jobs pages say, so adverts are quick to spot.
-//   node scripts/check-universities.mjs Mon        that day's third of the list (Mon, Wed or Fri)
+//   node scripts/check-universities.mjs Mon        that day's fifth of the list (Mon, Tue, Wed, Fri or Sun)
 //   node scripts/check-universities.mjs all 0 12   universities 0 to 11 of the whole list
 // It only finds leads. Open the advert itself before listing a job.
 import { readFileSync } from 'node:fs';
