@@ -1,6 +1,98 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "jobs": [
+    {
+      "id": "njp-10880-nhsrc-hepc-admin-officer",
+      "title": "Admin Officer (PPS-7 / BS-17), Hepatitis C Elimination Programme",
+      "organization": "Ministry of National Health Services, Regulations and Coordination",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "5+ years",
+      "positions": 1,
+      "salary": "PPS-7",
+      "description": "Contract post for MBA holders with at least 5 years of finance experience; health project experience preferred. Age 25-35.",
+      "posted": "2027-01-01",
+      "deadline": "2027-01-16",
+      "applyUrl": "https://www.njp.gov.pk/jobs/10880",
+      "sourceName": "National Job Portal",
+      "sourceType": "official"
+    },
+    {
+      "id": "akhsp-2027-01-research-associate-upper-chitral",
+      "title": "Research Associate (Elderly Care Project)",
+      "organization": "Aga Khan Health Service, Pakistan",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Sanoghor, Upper Chitral",
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": null,
+      "description": "Collects and analyses data, coordinates field work and helps write reports for a health service delivery study. Open to graduates in public health, social sciences, statistics or similar with at least one year of research or field data experience.",
+      "posted": "2027-01-01",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIboo",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
+    {
+      "id": "mercycorps-2026-12-community-screening-assistant-mardan",
+      "title": "Community Screening Assistant (Female)",
+      "organization": "Mercy Corps",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Mardan",
+      "field": "Medical & Health",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": null,
+      "description": "Female field role on a TB screening study, recording chest sounds with a digital stethoscope and keeping participant records. Asks for a bachelor's degree in a health-related field; experience is preferred rather than required, and district travel is involved.",
+      "posted": "2026-12-31",
+      "deadline": "2027-01-07",
+      "applyUrl": "https://recruiting2.ultipro.com/MER1024MERCY/JobBoard/6d4e8597-fa4e-4ef2-9c2c-5e0602922407/OpportunityDetail?opportunityId=f9edaefc-7791-4615-9cfe-cddc43de384c",
+      "sourceName": "Mercy Corps Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "lasoona-2026-12-lap-programme-officer-islamabad",
+      "title": "LAP Programme Officer",
+      "organization": "LASOONA",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "NGO & Development",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "5+ years",
+      "positions": 1,
+      "salary": null,
+      "description": "Organises safeguarding training, mentoring and peer learning for civil society organisations. Needs 16 years of education in a social science, law or related subject and five years with NGOs; the contract first runs to 30 April 2027 and women are encouraged to apply.",
+      "posted": "2026-12-31",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbop",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
     {
       "id": "njp-10871-exim-bank-officer-e-office",
       "title": "Officer E-Office",
@@ -25,6 +117,29 @@
       "sourceType": "official"
     },
     {
+      "id": "mustakbil-1440654-opex-quality-management-trainee",
+      "title": "Quality Management Trainee",
+      "organization": "Opex Enterprises",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Mustafabad (near Lahore)",
+      "field": "IT & Software",
+      "jobType": "Trainee Programme",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 25,000-30,000 per month",
+      "description": "Trainee role in ISO 9001 and information security consulting for foreign clients. For software engineering or computer science graduates, fresh or with 1-2 years of experience, with very good English.",
+      "posted": "2026-12-31",
+      "deadline": "2027-03-31",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1440654",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "brightspyre-2026-12-regional-coordinator-di-khan",
       "title": "Regional Coordinator",
       "organization": "Confidential NGO (advertised via BrightSpyre)",
@@ -46,6 +161,29 @@
       "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbor",
       "sourceName": "BrightSpyre",
       "sourceType": "portal"
+    },
+    {
+      "id": "meezan-2026-12-social-care-officer",
+      "title": "Social Care Officer",
+      "organization": "Meezan Bank",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Media & Communication",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Head office role answering customer queries and complaints on social media. Needs a degree in marketing, communications, media or a related field, 2-3 years of experience and rotating shifts.",
+      "posted": "2026-12-31",
+      "deadline": "2027-01-31",
+      "applyUrl": "https://fa-ewvh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11814",
+      "sourceName": "Meezan Bank Careers",
+      "sourceType": "official"
     },
     {
       "id": "ke-2026-12-am-branch-network-operations",
@@ -232,6 +370,30 @@
       "sourceType": "portal"
     },
     {
+      "id": "njp-10869-daanish-principal-ajk-gb",
+      "title": "Principal (OG-III), Daanish Schools in AJK and Gilgit-Baltistan",
+      "organization": "Ministry of Federal Education and Professional Training",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Azad Kashmir",
+        "Gilgit-Baltistan"
+      ],
+      "city": null,
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "5+ years",
+      "positions": 5,
+      "salary": "OG-III",
+      "description": "Heads of five new residential schools at Bagh, Bhimber, Ghanche, Sultanabad and Astore. Needs 16 years of education and 12 years' experience including 5 in leadership; maximum age 63.",
+      "posted": "2026-12-30",
+      "deadline": "2027-01-15",
+      "applyUrl": "https://www.njp.gov.pk/jobs/10869",
+      "sourceName": "National Job Portal",
+      "sourceType": "official"
+    },
+    {
       "id": "njp-10860-edb-accounts-audit-specialist",
       "title": "Accounts / Audit Specialist",
       "organization": "Engineering Development Board",
@@ -370,6 +532,29 @@
       "sourceType": "official"
     },
     {
+      "id": "mustakbil-1440577-synora-it-intern",
+      "title": "IT Intern (In-House)",
+      "organization": "Synora",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "IT & Software",
+      "jobType": "Internship",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "On-site IT support internship covering PCs, Windows and basic networking. A relevant diploma or course is preferred and immediate joiners are wanted.",
+      "posted": "2026-12-29",
+      "deadline": "2027-03-30",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1440577",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "fischer-2026-12-junior-mechanical-engineer",
       "title": "Junior Mechanical Engineer",
       "organization": "Fischer (Fatima Engineering Works)",
@@ -413,6 +598,30 @@
       "deadline": null,
       "applyUrl": "https://pk.linkedin.com/jobs/view/management-trainee-%E2%80%93-learning-development-at-cybernet-4505885814",
       "sourceName": "LinkedIn",
+      "sourceType": "portal"
+    },
+    {
+      "id": "accelerate-prosperity-2026-12-manager-finance-accounts",
+      "title": "Manager - Finance & Accounts",
+      "organization": "Accelerate Prosperity, Pakistan (AKDN)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Gilgit-Baltistan",
+        "Islamabad"
+      ],
+      "city": "Gilgit or Islamabad",
+      "field": "Banking & Finance",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "5+ years",
+      "positions": 1,
+      "salary": null,
+      "description": "Runs day-to-day accounting, budgeting, donor reporting and audits. Needs CA, ACCA, ACMA or a postgraduate finance qualification and five years of experience; candidates willing to be based in Gilgit are preferred.",
+      "posted": "2026-12-29",
+      "deadline": "2027-01-12",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbsr",
+      "sourceName": "BrightSpyre",
       "sourceType": "portal"
     },
     {
@@ -901,6 +1110,29 @@
       "sourceType": "official"
     },
     {
+      "id": "mustakbil-1440474-netrex-web-design-intern",
+      "title": "Wix and Shopify Web Design Intern",
+      "organization": "NETREX Inc",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "IT & Software",
+      "jobType": "Internship",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 20,000-60,000 per month",
+      "description": "Three-month paid internship building Wix and Shopify sites, with a permanent job possible for good performers. HTML is mandatory; students, fresh graduates and self-taught applicants can apply. Evening shift.",
+      "posted": "2026-12-28",
+      "deadline": "2027-03-29",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1440474",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "etea-925-bok-batch-trainee-officers",
       "title": "Batch Trainee Officers (BTOs) Programme",
       "organization": "The Bank of Khyber",
@@ -1273,6 +1505,29 @@
       "sourceType": "official"
     },
     {
+      "id": "kmui-2026-12-community-manager-front-desk-lahore",
+      "title": "Community Manager & Front Desk Officer",
+      "organization": "KM Ustawana International (Glided Desk)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Business & Management",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": null,
+      "description": "Looks after members and visitors of a co-working space and organises community events. Needs a bachelor's degree in business, marketing, communications or similar and 1-2 years in a related role.",
+      "posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIb8q",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
+    {
       "id": "bzu-2026-12-lecturers-bs18",
       "title": "Lecturer (BS-18), 14 departments",
       "organization": "Bahauddin Zakariya University",
@@ -1342,6 +1597,75 @@
       "sourceType": "portal"
     },
     {
+      "id": "kmui-2026-12-receptionist-narowal",
+      "title": "Receptionist",
+      "organization": "KM Ustawana International",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Narowal",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": null,
+      "description": "Front desk role handling visitors, calls and basic office records. Intermediate or bachelor's holders can apply; the advert asks for candidates from Khyber Pakhtunkhwa or Kashmir.",
+      "posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIb8v",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
+    {
+      "id": "mustakbil-1440200-titans-shopify-support-intern",
+      "title": "Shopify & Customer Support Intern",
+      "organization": "Titans Corporation",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Marketing & Sales",
+      "jobType": "Internship",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 25,000 per month",
+      "description": "Three-month internship managing online store listings and orders and answering customers, with a full-time opportunity based on performance. Intermediate or bachelor's students and graduates can apply.",
+      "posted": "2026-12-24",
+      "deadline": "2027-03-24",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1440200",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
+      "id": "kmui-2026-12-social-media-executive-lahore",
+      "title": "Social Media Executive",
+      "organization": "KM Ustawana International",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Media & Communication",
+      "jobType": "Job",
+      "education": "Intermediate",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Runs social media for a restaurant and co-working space at DHA Raya, including short videos and captions. Female candidates are encouraged to apply.",
+      "posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbwj",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
+    {
       "id": "tcf-2026-12-primary-principal-female-kotli-loharan",
       "title": "TCF Primary Principal (Female) - Khajuri Wala, Kotli Loharan",
       "organization": "The Citizens Foundation (TCF)",
@@ -1362,6 +1686,29 @@
       "deadline": null,
       "applyUrl": "https://careers.tcf.org.pk/job/tcf-primary-principal-female-kotli-loharan-sialkot-2/",
       "sourceName": "The Citizens Foundation Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-analytical-chemist",
+      "title": "Analytical Chemist",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 25,
+      "salary": "Lump sum package",
+      "description": "Contract post testing drug samples, open to BS (Hons) or MSc Chemistry graduates. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
       "sourceType": "official"
     },
     {
@@ -1408,6 +1755,167 @@
       "deadline": "2027-01-05",
       "applyUrl": "https://www.fuuastisb.edu.pk/Notifications/Faculty%20Required%20sp27.png",
       "sourceName": "Federal Urdu University of Arts, Science & Technology",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-assistant-bacteriologist",
+      "title": "Assistant Bacteriologist",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 4,
+      "salary": "Lump sum package",
+      "description": "Contract laboratory post for BS (Hons) or MSc Microbiology graduates. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "njp-10859-dho-aya",
+      "title": "Aya / Female Helper (BPS-1)",
+      "organization": "District Health Office (DHO) Islamabad",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Other",
+      "jobType": "Job",
+      "education": "Matric",
+      "experience": "1-2 years",
+      "positions": 2,
+      "salary": "BPS-1",
+      "description": "Regular post for women with Islamabad domicile, aged 18-37. The advert asks for a primary pass or higher and 2 years of relevant experience.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-06",
+      "applyUrl": "https://www.njp.gov.pk/jobs/10859",
+      "sourceName": "National Job Portal",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-biomedical-engineer",
+      "title": "Biomedical Engineer",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Engineering",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 4,
+      "salary": "Lump sum package",
+      "description": "Contract post for biomedical, electronics or electrical engineering graduates registered with the Pakistan Engineering Council. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-budget-accounts-officer",
+      "title": "Budget & Accounts Officer",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Banking & Finance",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 5,
+      "salary": "Lump sum package",
+      "description": "Contract finance post for MBA Finance, M.Com or MSc / Master's in Economics holders. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-cdc-computer-operator",
+      "title": "Computer Operator (Punjab AIDS Control Programme)",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 46,
+      "salary": "Lump sum package",
+      "description": "Contract post for BA/BSc (2nd division) holders with a four-month computer certificate. Punjab domicile, age 22–35 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-data-processing-officer",
+      "title": "Data Processing Officer",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "IT & Software",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": "Lump sum package",
+      "description": "Contract IT post for BS (Hons) or MSc Information Technology graduates. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "njp-10858-dho-driver",
+      "title": "Driver (BPS-4)",
+      "organization": "District Health Office (DHO) Islamabad",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Other",
+      "jobType": "Job",
+      "education": "Matric",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": "BPS-4",
+      "description": "Regular government driver post for Islamabad domicile holders aged 18-35 with a primary pass and an LTV/HTV licence; no experience needed.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-06",
+      "applyUrl": "https://www.njp.gov.pk/jobs/10858",
+      "sourceName": "National Job Portal",
       "sourceType": "official"
     },
     {
@@ -1595,6 +2103,98 @@
       "sourceType": "official"
     },
     {
+      "id": "nts-2026-12-punjab-cdc-medical-lab-technician",
+      "title": "Medical Laboratory Technician",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Diploma",
+      "experience": "1-2 years",
+      "positions": 33,
+      "salary": "Lump sum package",
+      "description": "Public health laboratory post for Intermediate holders with a Medical Laboratory Technology diploma or certification and one year of experience. Punjab domicile, age 25–35 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-cdc-medical-lab-technologist",
+      "title": "Medical Laboratory Technologist",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 66,
+      "salary": "Lump sum package",
+      "description": "Public health laboratory post needing 16 years of education in Medical Laboratory Technology and one year in a diagnostic lab. Punjab domicile, age 25–35 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-cdc-medical-officer-pacp",
+      "title": "Medical Officer (Punjab AIDS Control Programme)",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 46,
+      "salary": "Lump sum package",
+      "description": "Post for PMDC-registered MBBS doctors with at least three years in infectious diseases or HIV/AIDS care. Punjab domicile, age 25–40 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-microbiologist",
+      "title": "Micro Biologist",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 3,
+      "salary": "Lump sum package",
+      "description": "Contract laboratory post for BS (Hons) or MSc Microbiology graduates. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
       "id": "pjp-office-assistant-73",
       "title": "Office Assistant",
       "organization": "Punjab Socio-Economic Registry (PSER)",
@@ -1615,6 +2215,52 @@
       "deadline": "2027-01-07",
       "applyUrl": "https://jobs.punjab.gov.pk/new_recruit/job_detail/office-assistant-73",
       "sourceName": "Punjab Job Portal",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-dtl-pharmacist-analyst",
+      "title": "Pharmacist / Analyst",
+      "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 3,
+      "salary": "Lump sum package",
+      "description": "Contract post for Doctor of Pharmacy graduates registered with the Pharmacy Council in Register-A. Punjab domicile, age 22–32 (before relaxation). Labs are in Lahore, Faisalabad, Multan, Bahawalpur and Rawalpindi.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUy",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-cdc-physiotherapist",
+      "title": "Physiotherapist (Physical Rehabilitation Centres)",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 12,
+      "salary": "Lump sum package",
+      "description": "Post for physiotherapy graduates (16 years of education) with at least two years of practical experience. Punjab domicile, age 24–34 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
       "sourceType": "official"
     },
     {
@@ -1641,6 +2287,52 @@
       "sourceType": "portal"
     },
     {
+      "id": "nts-2026-12-punjab-cdc-psychologist-vct-counselor",
+      "title": "Psychologist / VCT Counselor (Punjab AIDS Control Programme)",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "3-5 years",
+      "positions": 46,
+      "salary": "Lump sum package",
+      "description": "Counselling post for Master's holders in psychology, sociology or behavioural sciences with at least three years of counselling experience. Punjab domicile, age 25–40 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-punjab-cdc-research-associate-phl",
+      "title": "Research Associate (Public Health Laboratories)",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 11,
+      "salary": "Lump sum package",
+      "description": "Post for 16-year graduates in statistics, computer science, economics, management or a similar subject with two years of relevant experience. Punjab domicile, age 24–40 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
       "id": "scf-2026-12-social-organizer-umerkot",
       "title": "Social Organizer",
       "organization": "Sindh Community Foundation",
@@ -1662,6 +2354,29 @@
       "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIbwv",
       "sourceName": "BrightSpyre",
       "sourceType": "portal"
+    },
+    {
+      "id": "nts-2026-12-punjab-cdc-staff-nurse",
+      "title": "Staff Nurse (Physical Rehabilitation Centres)",
+      "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Medical & Health",
+      "jobType": "Contract",
+      "education": "Diploma",
+      "experience": "1-2 years",
+      "positions": 18,
+      "salary": "Lump sum package",
+      "description": "Nursing post for BSc Nursing or General Nursing and Midwifery diploma holders with Nursing Council registration and one year of experience. Punjab domicile, age 23–33 (before relaxation).",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+      "sourceName": "NTS",
+      "sourceType": "official"
     },
     {
       "id": "njp-10853-dho-isb-statistical-assistant",
@@ -1823,6 +2538,29 @@
       "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpIb4q",
       "sourceName": "BrightSpyre",
       "sourceType": "portal"
+    },
+    {
+      "id": "hbl-2026-12-infosec-trainee",
+      "title": "InfoSec Trainee",
+      "organization": "HBL (Habib Bank Limited)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "IT & Software",
+      "jobType": "Trainee Programme",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Cybersecurity trainee role covering security monitoring, incident documentation and compliance. For graduates in information security, computer science, IT or engineering with up to one year of experience.",
+      "posted": "2026-12-22",
+      "deadline": "2027-01-22",
+      "applyUrl": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/32074",
+      "sourceName": "HBL Careers",
+      "sourceType": "official"
     },
     {
       "id": "ajkpsc-2026-3-lady-manager",
@@ -2125,6 +2863,29 @@
       "sourceType": "official"
     },
     {
+      "id": "confidential-ngo-2026-12-media-communication-coordinator-islamabad",
+      "title": "Media and Communication Coordinator (Visual Storytelling)",
+      "organization": "Confidential organisation (advertised via BrightSpyre)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Media & Communication",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 1,
+      "salary": null,
+      "description": "Films, photographs and edits stories about the organisation's programmes. Needs a degree in media or a related field (or a strong portfolio) and 3-5 years of video and photo work; two self-shot and edited pieces must be shown.",
+      "posted": "2026-12-21",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpILUj",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
+    {
       "id": "ptc-2026-12-territory-sales-manager-gwadar",
       "title": "Territory Sales Manager - Gwadar",
       "organization": "Pakistan Tobacco Company (BAT)",
@@ -2194,6 +2955,52 @@
       "sourceType": "official"
     },
     {
+      "id": "cnf-2026-12-junior-computer-operator",
+      "title": "Junior Computer Operator",
+      "organization": "Punjab Counter Narcotics Force (Excise, Taxation & Narcotics Control Department)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "Rs 158,142 per month (lump sum)",
+      "description": "Three-year contract for Intermediate holders with computer science or a computer diploma and 30 wpm English typing, age 18–30 plus relaxation. Send the form by post or by hand to CNF headquarters in Lahore.",
+      "posted": "2026-12-20",
+      "deadline": "2027-01-02",
+      "applyUrl": "https://punjabcnf.gop.pk/system/files?file=Advertisement_JCO_LC_Driver_NQ_SW_Cook_0.pdf",
+      "sourceName": "Punjab CNF",
+      "sourceType": "official"
+    },
+    {
+      "id": "cnf-2026-12-lady-constable",
+      "title": "Lady Constable",
+      "organization": "Punjab Counter Narcotics Force (Excise, Taxation & Narcotics Control Department)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Defence & Police",
+      "jobType": "Contract",
+      "education": "Matric",
+      "experience": "Fresh",
+      "positions": 11,
+      "salary": "Rs 113,810 per month (lump sum)",
+      "description": "Three-year contract for women with Matric (2nd division), age 18–25 plus five years' relaxation, minimum height 5 ft 2 in, with a 1.6 km run test. Send the form by post or by hand to CNF headquarters in Lahore.",
+      "posted": "2026-12-20",
+      "deadline": "2027-01-02",
+      "applyUrl": "https://punjabcnf.gop.pk/system/files?file=Advertisement_JCO_LC_Driver_NQ_SW_Cook_0.pdf",
+      "sourceName": "Punjab CNF",
+      "sourceType": "official"
+    },
+    {
       "id": "pjp-legal-associate-1",
       "title": "Legal Associate",
       "organization": "Punjab Public Private Partnership Authority",
@@ -2260,6 +3067,52 @@
       "deadline": "2027-01-06",
       "applyUrl": "https://reliefweb.int/job/4243655/va26p211v01-project-officer-lp2",
       "sourceName": "ReliefWeb",
+      "sourceType": "portal"
+    },
+    {
+      "id": "cnf-2026-12-sub-inspector-it-ai",
+      "title": "Sub-Inspector (IT/AI)",
+      "organization": "Punjab Counter Narcotics Force (Excise, Taxation & Narcotics Control Department)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "IT & Software",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 16,
+      "salary": "Rs 185,820 per month (lump sum)",
+      "description": "Contract post for 16-year IT or computer science graduates with one year in networks, databases, security or AI. Punjab domicile, age 24–30 plus relaxation; applications go by post or by hand to Lahore.",
+      "posted": "2026-12-20",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://punjabcnf.gop.pk/system/files?file=Advertisement_DD%28IT-AI%29_AD%28Legal%29_SI%28IT-AI%29_2.pdf",
+      "sourceName": "Punjab CNF",
+      "sourceType": "official"
+    },
+    {
+      "id": "kmui-2026-12-business-development-officer-narowal",
+      "title": "Business Development Officer",
+      "organization": "KM Ustawana International",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Narowal",
+      "field": "Marketing & Sales",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": null,
+      "description": "Finds new clients, prepares proposals and follows up on sales. Open to business or marketing graduates; earlier sales or business development experience is preferred.",
+      "posted": "2026-12-19",
+      "deadline": "2027-01-19",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpILUo",
+      "sourceName": "BrightSpyre",
       "sourceType": "portal"
     },
     {
@@ -2654,6 +3507,52 @@
       "sourceType": "official"
     },
     {
+      "id": "nts-2026-12-wcla-assistant-director-architect",
+      "title": "Assistant Director (Architect) (BPS-17)",
+      "organization": "Punjab Walled Cities and Heritage Areas Authority",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Engineering",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-17",
+      "description": "Contract post for Bachelor of Architecture graduates, age 21–28 before the usual Punjab relaxation. No experience is listed; apply through NTS.",
+      "posted": "2026-12-17",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDQz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "nts-2026-12-wcla-assistant-director-engineer",
+      "title": "Assistant Director (Engineer) (BPS-17)",
+      "organization": "Punjab Walled Cities and Heritage Areas Authority",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Engineering",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-17",
+      "description": "Contract post for BSc Civil Engineering graduates, age 21–28 before the usual Punjab relaxation. No experience is listed; apply through NTS.",
+      "posted": "2026-12-17",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDQz",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
       "id": "ppsc-2026-14-assistant-director-accounts-shcme",
       "title": "Assistant Director Accounts / Budget & Accounts Officer / Audit Officer (BS-17)",
       "organization": "Specialized Healthcare & Medical Education Department, Punjab",
@@ -2794,26 +3693,25 @@
       "sourceType": "official"
     },
     {
-      "id": "nts-2026-12-moib-data-center-technician",
-      "title": "Data Center Technician (IT) (PPS-5)",
-      "organization": "Ministry of Information & Broadcasting - Digital Communication Department",
+      "id": "nts-2026-12-wcla-computer-operator",
+      "title": "Computer Operator (BPS-12)",
+      "organization": "Punjab Walled Cities and Heritage Areas Authority",
       "recruiter": "NTS",
       "sector": "Government",
       "provinces": [
-        "Islamabad",
         "Punjab"
       ],
-      "city": null,
-      "field": "IT & Software",
+      "city": "Lahore",
+      "field": "Admin & Clerical",
       "jobType": "Contract",
-      "education": "Diploma",
+      "education": "Intermediate",
       "experience": "Fresh",
-      "positions": 2,
-      "salary": "PPS-5",
-      "description": "Evening and night shift technician for a data centre and network operations centre on a one-year project contract, posted in Islamabad or Lahore. Needs a DAE, a 14-year bachelor's in computing, electronics or telecom, or Intermediate with an IT diploma; three years of experience is preferred, age 18-35.",
+      "positions": 3,
+      "salary": "BPS-12",
+      "description": "Contract post for ICS holders, or Intermediate with MS Office skills, who type 40 words a minute. Age 18–25 before relaxation; apply through NTS.",
       "posted": "2026-12-17",
-      "deadline": "2026-12-31",
-      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDQx",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDQz",
       "sourceName": "NTS",
       "sourceType": "official"
     },
@@ -3004,6 +3902,29 @@
       "sourceType": "official"
     },
     {
+      "id": "confidential-ngo-2026-12-program-officer-islamabad",
+      "title": "Program Officer",
+      "organization": "Confidential organisation (advertised via BrightSpyre)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "NGO & Development",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 2,
+      "salary": null,
+      "description": "Development sector post covering capacity-building and legislative advocacy work. Asks for a university degree, preferably a master's in social work, development studies, international relations or public policy, and 4-5 years of experience.",
+      "posted": "2026-12-17",
+      "deadline": "2027-01-03",
+      "applyUrl": "https://resume.brightspyre.com/jobs/ywnb_IGsUj5BZQwqrUaaDZGpILgr",
+      "sourceName": "BrightSpyre",
+      "sourceType": "portal"
+    },
+    {
       "id": "ppsc-2026-14-stenographer-bor-lahore",
       "title": "Stenographer (BS-15)",
       "organization": "Board of Revenue, Punjab",
@@ -3047,6 +3968,29 @@
       "deadline": "2027-01-01",
       "applyUrl": "https://www.ppsc.gop.pk/Adds/Ad_14_2026_20261217094008_1f5903.pdf",
       "sourceName": "PPSC",
+      "sourceType": "official"
+    },
+    {
+      "id": "njp-10819-pseb-support-staff",
+      "title": "Support Staff (PPS-4)",
+      "organization": "Pakistan Software Export Board (PSEB)",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": null,
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Intermediate",
+      "experience": "3-5 years",
+      "positions": 1,
+      "salary": "PPS-4",
+      "description": "Project support post needing at least FA and 4 years as support staff; age 25-40.",
+      "posted": "2026-12-17",
+      "deadline": "2027-01-02",
+      "applyUrl": "https://www.njp.gov.pk/jobs/10819",
+      "sourceName": "National Job Portal",
       "sourceType": "official"
     },
     {
@@ -3096,6 +4040,53 @@
       "sourceType": "official"
     },
     {
+      "id": "hbl-2026-12-trade-trainee",
+      "title": "Trade Trainee",
+      "organization": "HBL (Habib Bank Limited)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh",
+        "Punjab"
+      ],
+      "city": "Karachi, Lahore, Sialkot, Faisalabad",
+      "field": "Banking & Finance",
+      "jobType": "Trainee Programme",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Trainee role with the trade operations team, helping with projects, records and documentation. Open to commerce or business graduates aged 20 to 27.",
+      "posted": "2026-12-16",
+      "deadline": "2027-01-20",
+      "applyUrl": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31931",
+      "sourceName": "HBL Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "hbl-2026-12-corporate-trainee",
+      "title": "Corporate Trainee",
+      "organization": "HBL (Habib Bank Limited)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Banking & Finance",
+      "jobType": "Trainee Programme",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Trainee role supporting corporate banking relationship managers with financial analysis, credit data and client due diligence. Open to fresh business graduates.",
+      "posted": "2026-12-15",
+      "deadline": "2027-01-08",
+      "applyUrl": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31872",
+      "sourceName": "HBL Careers",
+      "sourceType": "official"
+    },
+    {
       "id": "motive-2026-12-direct-mail-gifting-specialist",
       "title": "Direct Mail & Gifting Specialist",
       "organization": "Motive",
@@ -3116,6 +4107,29 @@
       "deadline": null,
       "applyUrl": "https://job-boards.greenhouse.io/gomotive/jobs/8976376002",
       "sourceName": "Motive Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "meezan-2026-12-email-analyst",
+      "title": "Email Analyst",
+      "organization": "Meezan Bank",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Banking & Finance",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Handles customer queries and complaints received by email and follows them up with bank departments. Needs a bachelor's degree and at least 2 years of relevant experience.",
+      "posted": "2026-12-15",
+      "deadline": "2027-01-15",
+      "applyUrl": "https://fa-ewvh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11666",
+      "sourceName": "Meezan Bank Careers",
       "sourceType": "official"
     },
     {
@@ -3211,31 +4225,6 @@
       "sourceType": "official"
     },
     {
-      "id": "motive-2026-12-sr-support-account-manager",
-      "title": "Sr. Support Account Manager",
-      "organization": "Motive",
-      "recruiter": null,
-      "sector": "Private",
-      "provinces": [
-        "Islamabad",
-        "Punjab",
-        "Remote"
-      ],
-      "city": "Islamabad / Lahore",
-      "field": "IT & Software",
-      "jobType": "Job",
-      "education": "Bachelor's",
-      "experience": "1-2 years",
-      "positions": null,
-      "salary": null,
-      "description": "Customer-facing role in Motive's global technical support team, handling escalations for key accounts and running proactive outreach on known issues. Needs at least 2 years in technical support, customer support or account management; listed as remote for Islamabad and Lahore.",
-      "posted": "2026-12-15",
-      "deadline": null,
-      "applyUrl": "https://job-boards.greenhouse.io/gomotive/jobs/8921183002",
-      "sourceName": "Motive Careers",
-      "sourceType": "official"
-    },
-    {
       "id": "etea-917-steno-typist-kohistan-lower",
       "title": "Steno Typist (BPS-14)",
       "organization": "District Judiciary Lower Kohistan",
@@ -3257,6 +4246,29 @@
       "applyUrl": "https://etea.online/advertisement/917_district_session_kohstan_2026.jpg",
       "sourceName": "ETEA",
       "sourceType": "official"
+    },
+    {
+      "id": "mustakbil-1439611-centrox-bd-intern",
+      "title": "Business Development Intern (Digital Marketing)",
+      "organization": "Centrox AI",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Marketing & Sales",
+      "jobType": "Internship",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 30,000-35,000 per month",
+      "description": "Finding and contacting potential clients for digital marketing services. For graduates in business, marketing, commerce or mass communication.",
+      "posted": "2026-12-14",
+      "deadline": "2027-03-14",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1439611",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
     },
     {
       "id": "motive-2026-12-implementation-consultant",
@@ -3328,6 +4340,29 @@
       "sourceType": "official"
     },
     {
+      "id": "mustakbil-1439549-blueclays-medical-billing-intern",
+      "title": "Medical Billing Intern (Night Shift)",
+      "organization": "Blueclays",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Admin & Clerical",
+      "jobType": "Internship",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 10,000-30,000 per month",
+      "description": "Training internship in medical billing at the Gulshan-e-Ravi office. Fresh graduates with basic English and computer skills can apply; night shift, on-site only.",
+      "posted": "2026-12-13",
+      "deadline": "2027-03-13",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1439549",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "etea-914-police-constable",
       "title": "Police Constable (BPS-07)",
       "organization": "Khyber Pakhtunkhwa Police",
@@ -3351,73 +4386,27 @@
       "sourceType": "official"
     },
     {
-      "id": "spsc-2026-10-assistant-engineer-civil-cw",
-      "title": "Assistant Engineer (Civil) (BPS-17)",
-      "organization": "Communication & Works Department, Sindh",
-      "recruiter": "SPSC",
-      "sector": "Government",
+      "id": "mustakbil-1439471-centrox-content-intern",
+      "title": "Content Writing Intern (AI & Tech)",
+      "organization": "Centrox AI",
+      "recruiter": null,
+      "sector": "Private",
       "provinces": [
-        "Sindh"
+        "Islamabad"
       ],
-      "city": null,
-      "field": "Engineering",
-      "jobType": "Job",
+      "city": "Islamabad",
+      "field": "Media & Communication",
+      "jobType": "Internship",
       "education": "Bachelor's",
       "experience": "Fresh",
-      "positions": 31,
-      "salary": "BPS-17",
-      "description": "Entry-level engineer posts filled through a competitive examination, split between rural and urban Sindh quotas with seats for women, minorities and differently abled candidates. Needs a second-division civil engineering degree and PEC registration; age 21-30. Applications close at 5 pm on the last day.",
+      "positions": null,
+      "salary": "PKR 30,000-35,000 per month",
+      "description": "Writing and editing blogs and web content about AI and technology. For students or recent graduates with strong English.",
       "posted": "2026-12-11",
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.spsc.gov.pk/advertisement/2026/adv-10-2026.pdf",
-      "sourceName": "SPSC",
-      "sourceType": "official"
-    },
-    {
-      "id": "spsc-2026-10-assistant-engineer-civil-college-education",
-      "title": "Assistant Engineer (Civil) (BPS-17)",
-      "organization": "College Education Works, College Education Department, Sindh",
-      "recruiter": "SPSC",
-      "sector": "Government",
-      "provinces": [
-        "Sindh"
-      ],
-      "city": null,
-      "field": "Engineering",
-      "jobType": "Job",
-      "education": "Bachelor's",
-      "experience": "Fresh",
-      "positions": 6,
-      "salary": "BPS-17",
-      "description": "Open-merit engineer posts (four rural, two urban) filled through a competitive examination. Needs a second-division B.E. Civil and PEC registration; age 21-28.",
-      "posted": "2026-12-11",
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.spsc.gov.pk/advertisement/2026/adv-10-2026.pdf",
-      "sourceName": "SPSC",
-      "sourceType": "official"
-    },
-    {
-      "id": "spsc-2026-10-assistant-engineer-electrical-cw",
-      "title": "Assistant Engineer (Electrical) (BPS-17)",
-      "organization": "Communication & Works Department, Sindh",
-      "recruiter": "SPSC",
-      "sector": "Government",
-      "provinces": [
-        "Sindh"
-      ],
-      "city": null,
-      "field": "Engineering",
-      "jobType": "Job",
-      "education": "Bachelor's",
-      "experience": "Fresh",
-      "positions": 2,
-      "salary": "BPS-17",
-      "description": "Two open-merit posts (one rural, one urban) filled through a competitive examination. Needs a second-division electrical engineering degree and PEC registration; age 21-30.",
-      "posted": "2026-12-11",
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.spsc.gov.pk/advertisement/2026/adv-10-2026.pdf",
-      "sourceName": "SPSC",
-      "sourceType": "official"
+      "deadline": "2027-01-11",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1439471",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
     },
     {
       "id": "bpsc-2026-10-assistant-director-environment",
@@ -3926,6 +4915,29 @@
       "sourceType": "portal"
     },
     {
+      "id": "mustakbil-1439233-titans-fashion-design-intern",
+      "title": "Fashion Designer Intern",
+      "organization": "Titans Corporation",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Other",
+      "jobType": "Internship",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 25,000 per month",
+      "description": "Three-month on-site internship researching sportswear trends and preparing design sketches and digital illustrations.",
+      "posted": "2026-12-07",
+      "deadline": "2027-03-07",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1439233",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "army-2027-lady-cadet-course-29",
       "title": "Lady Cadet Course 29",
       "organization": "Pakistan Army",
@@ -3947,6 +4959,29 @@
       "applyUrl": "https://www.joinpakarmy.gov.pk/course?com_type=lcc_comission",
       "sourceName": "Join Pak Army",
       "sourceType": "official"
+    },
+    {
+      "id": "mustakbil-1439244-cinegenic-social-media-intern",
+      "title": "Social Media Intern",
+      "organization": "Cinegenic Studios",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Media & Communication",
+      "jobType": "Internship",
+      "education": "Intermediate",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 10,000-15,000 per month",
+      "description": "Beginner internship planning and creating social media content. Aimed at undergraduate students; evening shift.",
+      "posted": "2026-12-07",
+      "deadline": "2027-02-07",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1439244",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
     },
     {
       "id": "devsinc-2026-12-trainee-technical-consultant-d365",
@@ -3992,6 +5027,29 @@
       "deadline": null,
       "applyUrl": "https://job-boards.greenhouse.io/acumen/jobs/8973385002",
       "sourceName": "Acumen Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "hbl-2026-12-tech-trainee-ai",
+      "title": "Tech Trainee - AI",
+      "organization": "HBL (Habib Bank Limited)",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "IT & Software",
+      "jobType": "Trainee Programme",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Data-focused trainee role profiling and classifying bank data and checking its quality, using tools such as Excel, SQL and Power BI. Requires a computer science degree.",
+      "posted": "2026-12-04",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31589",
+      "sourceName": "HBL Careers",
       "sourceType": "official"
     },
     {
@@ -4087,6 +5145,29 @@
       "sourceType": "official"
     },
     {
+      "id": "mustakbil-1438805-mushko-hr-executive",
+      "title": "Fresh Graduate HR Executive",
+      "organization": "Mushko Printing Solutions",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Business & Management",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 60,000-70,000 per month",
+      "description": "Entry-level HR role at the Karachi office, maintaining employee records and supporting day-to-day HR work. Open to fresh graduates.",
+      "posted": "2026-12-01",
+      "deadline": "2027-03-01",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1438805",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "devsinc-2026-12-video-editor-videographer",
       "title": "Video Editor & Videographer",
       "organization": "Devsinc",
@@ -4134,6 +5215,52 @@
       "sourceType": "official"
     },
     {
+      "id": "mustakbil-1438435-nextchem-commercial-intern",
+      "title": "Commercial Intern",
+      "organization": "Next Chem Indenting House",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Business & Management",
+      "jobType": "Internship",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 15,000-30,000 per month",
+      "description": "Internship in the commercial department of a pharmaceutical and chemical trading firm. Needs a bachelor's degree; health sciences, pharmacy or biotechnology graduates are preferred.",
+      "posted": "2026-11-24",
+      "deadline": "2027-02-24",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1438435",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
+      "id": "mustakbil-1438109-namuve-hr-intern",
+      "title": "HR Intern",
+      "organization": "Namuve",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Business & Management",
+      "jobType": "Internship",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 20,000-25,000 per month",
+      "description": "HR internship covering recruitment support, records and office administration, advertised as able to lead to a job. For HR or business administration graduates and students.",
+      "posted": "2026-11-18",
+      "deadline": "2027-02-18",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1438109",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
       "id": "mustakbil-1437583-sirajdin-sales-marketing-intern",
       "title": "Sales & Marketing Intern (Fresh Graduates)",
       "organization": "Siraj Din Energy Pvt. Ltd.",
@@ -4153,6 +5280,29 @@
       "posted": "2026-11-08",
       "deadline": "2027-02-08",
       "applyUrl": "https://www.mustakbil.com/jobs/job/1437583",
+      "sourceName": "Mustakbil",
+      "sourceType": "portal"
+    },
+    {
+      "id": "mustakbil-1436207-modern-interior-design-intern",
+      "title": "Interior Designer / Architect Intern",
+      "organization": "Modern Interior",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Sindh"
+      ],
+      "city": "Karachi",
+      "field": "Engineering",
+      "jobType": "Internship",
+      "education": "Diploma",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": "PKR 15,000-30,000 per month",
+      "description": "Design internship from concepts to drawings and presentations. For students or recent diploma or degree holders in interior design or architecture.",
+      "posted": "2026-10-12",
+      "deadline": "2027-01-12",
+      "applyUrl": "https://www.mustakbil.com/jobs/job/1436207",
       "sourceName": "Mustakbil",
       "sourceType": "portal"
     },
@@ -4203,6 +5353,29 @@
       "sourceType": "official"
     },
     {
+      "id": "nts-2027-01-punjab-piw-ad-civil",
+      "title": "Assistant Director (Civil), Planning & Implementation Wing",
+      "organization": "Health & Population Department, Punjab",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Engineering",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 4,
+      "salary": "Lump sum",
+      "description": "For PEC-registered civil engineering graduates with 3 years of experience, age 25-40. Punjab domicile.",
+      "posted": null,
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUw",
+      "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
       "id": "lums-2026-12-assistant-professor-educational-psychology",
       "title": "Assistant Professor, Educational Psychology",
       "organization": "LUMS (Lahore University of Management Sciences)",
@@ -4249,6 +5422,29 @@
       "sourceType": "official"
     },
     {
+      "id": "nts-2026-12-punjab-pqcb-budget-accounts-officer",
+      "title": "Budget & Accounts Officer",
+      "organization": "Health & Population Department, Punjab (Provincial Quality Control Board)",
+      "recruiter": "NTS",
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": null,
+      "field": "Banking & Finance",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": "Lump sum package",
+      "description": "Contract finance post for MBA Finance, M.Com or 16-year Economics graduates with Punjab domicile, age 22–32. Apply online through NTS; the printed advert shows the year as 2026 but the department's careers page gives 5 January 2027.",
+      "posted": null,
+      "deadline": "2027-01-05",
+      "applyUrl": "https://pshealthpunjab.gov.pk/Home/Jobs",
+      "sourceName": "Punjab Health & Population Department",
+      "sourceType": "official"
+    },
+    {
       "id": "alfalah-call-center-officer",
       "title": "Call Center Officer",
       "organization": "Bank Alfalah",
@@ -4273,26 +5469,26 @@
       "sourceType": "official"
     },
     {
-      "id": "aku-2026-12-clinical-nurse-home-health-karachi",
-      "title": "Clinical Nurse, Home Health Programme (Karachi)",
-      "organization": "Aga Khan University Hospital",
-      "recruiter": null,
-      "sector": "Private",
+      "id": "nts-2026-12-punjab-hsiu-community-health-supervisor",
+      "title": "Community Health Supervisor",
+      "organization": "Health & Population Department, Punjab (Healthcare Services Implementation Unit)",
+      "recruiter": "NTS",
+      "sector": "Government",
       "provinces": [
-        "Sindh"
+        "Punjab"
       ],
-      "city": "Karachi",
+      "city": null,
       "field": "Medical & Health",
-      "jobType": "Job",
+      "jobType": "Contract",
       "education": "Diploma",
-      "experience": "1-2 years",
-      "positions": null,
-      "salary": null,
-      "description": "Provides planned nursing care and medication to patients at home under AKUH's outreach services. Requires a diploma in nursing (or post-RN BScN in progress), a valid Pakistan Nursing Council licence and at least one year of relevant experience.",
+      "experience": "Fresh",
+      "positions": 3586,
+      "salary": "Lump sum package",
+      "description": "Large female-only contract intake for BSN, BS Midwifery, nursing-plus-midwifery diploma or BS Public Health holders; LHV or associate-degree midwives need one year of experience. Punjab domicile, age 20–30; apply online through NTS.",
       "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.aku.edu/vacancies/pages/job-detail.aspx?JobID=10287&Title=Clinical%20Nurse,%20Home%20Health%20Programme%20(Karachi)",
-      "sourceName": "Aga Khan University Careers",
+      "deadline": "2027-01-10",
+      "applyUrl": "https://nts.org.pk/Test&Products/Announced/12_26/HSIU_Dec2026_Online/HSIU.php",
+      "sourceName": "NTS",
       "sourceType": "official"
     },
     {
@@ -4342,29 +5538,6 @@
       "sourceType": "official"
     },
     {
-      "id": "iba-khi-2026-12-executive-cdc",
-      "title": "Executive, Career Development Center",
-      "organization": "Institute of Business Administration (IBA)",
-      "recruiter": null,
-      "sector": "Government",
-      "provinces": [
-        "Sindh"
-      ],
-      "city": "Karachi",
-      "field": "Business & Management",
-      "jobType": "Job",
-      "education": "Bachelor's",
-      "experience": "1-2 years",
-      "positions": null,
-      "salary": null,
-      "description": "Helps run employer engagement, internships and placement activities. Asks for about 1 year of experience but says fresh graduates are encouraged to apply. Closes 31 December.",
-      "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://careers.iba.edu.pk/",
-      "sourceName": "Institute of Business Administration (IBA)",
-      "sourceType": "official"
-    },
-    {
       "id": "sbkwu-2026-12-faculty-quetta",
       "title": "Female Faculty (Assistant Professor to Professor)",
       "organization": "Sardar Bahadur Khan Women's University",
@@ -4411,49 +5584,26 @@
       "sourceType": "official"
     },
     {
-      "id": "fast-2026-12-faculty-computer-engineering-lahore",
-      "title": "Lecturer / Assistant Professor - Computer Engineering (Lahore Campus)",
-      "organization": "FAST-NUCES",
-      "recruiter": null,
-      "sector": "Private",
+      "id": "nts-2026-12-punjab-pqcb-law-officer",
+      "title": "Law Officer",
+      "organization": "Health & Population Department, Punjab (Provincial Quality Control Board)",
+      "recruiter": "NTS",
+      "sector": "Government",
       "provinces": [
         "Punjab"
       ],
-      "city": "Lahore",
-      "field": "Education & Teaching",
-      "jobType": "Job",
-      "education": "Master's",
-      "experience": "Fresh",
-      "positions": null,
-      "salary": null,
-      "description": "Faculty posts in the Department of Computer Engineering at the Lahore campus: lecturers need an MS and assistant professors a PhD in computer engineering. Applicants must hold PEC registration; appointments follow HEC criteria.",
+      "city": null,
+      "field": "Law & Judiciary",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": "Lump sum package",
+      "description": "Contract legal post for an LLM holder registered as an advocate, or an LLB holder with two years of practice. Punjab domicile, age 22–32; apply online through NTS.",
       "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.nu.edu.pk/Career/Details/353",
-      "sourceName": "FAST-NUCES Careers",
-      "sourceType": "official"
-    },
-    {
-      "id": "fast-2026-12-faculty-electrical-engineering-lahore",
-      "title": "Lecturer / Assistant Professor - Electrical Engineering (Lahore Campus)",
-      "organization": "FAST-NUCES",
-      "recruiter": null,
-      "sector": "Private",
-      "provinces": [
-        "Punjab"
-      ],
-      "city": "Lahore",
-      "field": "Education & Teaching",
-      "jobType": "Job",
-      "education": "Master's",
-      "experience": "Fresh",
-      "positions": null,
-      "salary": null,
-      "description": "Faculty posts in the Department of Electrical Engineering at the Lahore campus: lecturers need an MS and assistant professors a PhD in electrical engineering. Applicants must hold PEC registration; appointments follow HEC criteria.",
-      "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.nu.edu.pk/Career/Details/353",
-      "sourceName": "FAST-NUCES Careers",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://pshealthpunjab.gov.pk/Home/Jobs",
+      "sourceName": "Punjab Health & Population Department",
       "sourceType": "official"
     },
     {
@@ -4503,49 +5653,26 @@
       "sourceType": "official"
     },
     {
-      "id": "aiou-2026-12-research-assistant-digital-finance",
-      "title": "Research Assistant (Digital Finance Research Project)",
-      "organization": "Allama Iqbal Open University",
-      "recruiter": null,
+      "id": "nts-2027-01-punjab-piw-research-associate",
+      "title": "Research Associate, Planning & Implementation Wing",
+      "organization": "Health & Population Department, Punjab",
+      "recruiter": "NTS",
       "sector": "Government",
-      "provinces": [
-        "Islamabad"
-      ],
-      "city": "Islamabad",
-      "field": "Science & Research",
-      "jobType": "Contract",
-      "education": "Bachelor's",
-      "experience": "Fresh",
-      "positions": 1,
-      "salary": "Rs. 15,000 per month",
-      "description": "Four-month project post in the Faculty of Social Sciences and Humanities for a study on digital finance and micro-businesses. Needs a bachelor's in BBA, accounting and finance, business analytics or similar; MS/MPhil students with data collection experience are preferred. Apply by email as set out in the advert.",
-      "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://www.aiou.edu.pk/sites/default/files/2026-12/Research%20Assistant%20Project%20Post_03122026.pdf",
-      "sourceName": "Allama Iqbal Open University",
-      "sourceType": "official"
-    },
-    {
-      "id": "lums-2026-12-research-assistant-mhrc",
-      "title": "Research Assistant (Economics)",
-      "organization": "LUMS (Lahore University of Management Sciences)",
-      "recruiter": null,
-      "sector": "Private",
       "provinces": [
         "Punjab"
       ],
       "city": "Lahore",
-      "field": "Social Sciences",
+      "field": "Science & Research",
       "jobType": "Contract",
       "education": "Bachelor's",
-      "experience": "Fresh",
-      "positions": null,
-      "salary": null,
-      "description": "Research support for an impact study of rural water and sanitation in Punjab, including surveys and data analysis. Economics graduates, including fresh ones. Closes 31 December.",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": "Lump sum",
+      "description": "For 16-year graduates in statistics, economics, data science, public or business administration and similar, with 2 years of experience, age 24-38. Punjab domicile.",
       "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://hr.lums.edu.pk/node/31493",
-      "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "deadline": "2027-01-05",
+      "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUw",
+      "sourceName": "NTS",
       "sourceType": "official"
     },
     {
@@ -4731,29 +5858,6 @@
       "deadline": null,
       "applyUrl": "https://www.folio3.com/careers/trainee-functional-consultant-dynamics",
       "sourceName": "Folio3 Careers",
-      "sourceType": "official"
-    },
-    {
-      "id": "sau-2026-12-visiting-faculty",
-      "title": "Visiting Faculty, First Semester 2027",
-      "organization": "Sindh Agriculture University, Tandojam",
-      "recruiter": null,
-      "sector": "Government",
-      "provinces": [
-        "Sindh"
-      ],
-      "city": "Tando Jam",
-      "field": "Education & Teaching",
-      "jobType": "Contract",
-      "education": "MPhil / PhD",
-      "experience": "Fresh",
-      "positions": null,
-      "salary": "Rs 1,200 to 1,800 per hour",
-      "description": "Part-time teaching in agriculture, veterinary, computing, languages and other subjects at Tandojam and Khairpur Mirs. Normally needs an MS/MPhil or PhD; apply online. Closes 31 December.",
-      "posted": null,
-      "deadline": "2026-12-31",
-      "applyUrl": "https://jobs.sau.edu.pk/jobs",
-      "sourceName": "Sindh Agriculture University, Tandojam",
       "sourceType": "official"
     }
   ]
