@@ -671,6 +671,29 @@
       "sourceType": "portal"
     },
     {
+      "id": "giki-2027-medical-officer",
+      "title": "Medical Officer (walk-in interview)",
+      "organization": "Ghulam Ishaq Khan Institute",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Topi",
+      "field": "Medical & Health",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": null,
+      "description": "For PMDC-registered MBBS doctors at the GIK medical centre; two years of experience preferred. Walk-in interview on 6 January, 10 am to 2 pm.",
+      "posted": "2026-12-29",
+      "deadline": "2027-01-06",
+      "applyUrl": "https://giki.edu.pk/2026/12/29/walk-in-interview/",
+      "sourceName": "Ghulam Ishaq Khan Institute",
+      "sourceType": "official"
+    },
+    {
       "id": "help-in-need-2026-12-people-culture-officer-islamabad",
       "title": "People & Culture Officer",
       "organization": "Help in Need",
@@ -1436,6 +1459,29 @@
       "sourceType": "official"
     },
     {
+      "id": "aup-2027-visiting-lecturer-cs-mardan",
+      "title": "Visiting Lecturer, Computer Science",
+      "organization": "The University of Agriculture Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Mardan",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": null,
+      "description": "Two part-time teaching posts at the Amir Muhammad Khan Campus in Mardan. Contact the campus to confirm eligibility.",
+      "posted": "2026-12-25",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://aup.edu.pk/a/jobs/detail/436",
+      "sourceName": "The University of Agriculture Peshawar",
+      "sourceType": "official"
+    },
+    {
       "id": "pjp-accountant-pps-06",
       "title": "Accountant (PPS-06)",
       "organization": "Punjab Forest Department (GIS Lab)",
@@ -1689,6 +1735,52 @@
       "sourceType": "official"
     },
     {
+      "id": "uetp-2027-visiting-faculty-mechanical",
+      "title": "Visiting Faculty, Mechanical Engineering",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "Master's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Part-time teaching for Spring 2027. Needs an MSc in Mechanical Engineering. Walk-in interview on 7 January at 10 am; bring CV, CNIC copy and original degrees.",
+      "posted": "2026-12-24",
+      "deadline": "2027-01-07",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/Visiting-Faculty-2027-Advertisement.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
+      "sourceType": "official"
+    },
+    {
+      "id": "uetp-2027-berc-account-assistant",
+      "title": "Account Assistant, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Banking & Finance",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": null,
+      "description": "For accounting, finance, commerce, economics or business graduates with two years of experience. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
+      "sourceType": "official"
+    },
+    {
       "id": "nts-2026-12-punjab-dtl-analytical-chemist",
       "title": "Analytical Chemist",
       "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
@@ -1850,6 +1942,29 @@
       "sourceType": "official"
     },
     {
+      "id": "uetp-2027-berc-communication-officer",
+      "title": "Communication Officer, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Media & Communication",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 1,
+      "salary": null,
+      "description": "For graduates in public relations, journalism, development studies, business or a related field; up to six years of experience. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
+      "sourceType": "official"
+    },
+    {
       "id": "nts-2026-12-punjab-cdc-computer-operator",
       "title": "Computer Operator (Punjab AIDS Control Programme)",
       "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
@@ -1939,6 +2054,52 @@
       "deadline": "2027-01-06",
       "applyUrl": "https://www.njp.gov.pk/jobs/10857",
       "sourceName": "National Jobs Portal",
+      "sourceType": "official"
+    },
+    {
+      "id": "uetp-2027-berc-graphics-designer",
+      "title": "Graphics Designer, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Media & Communication",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": null,
+      "description": "Needs a design-related degree, two years of design experience and work on a donor-funded project. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
+      "sourceType": "official"
+    },
+    {
+      "id": "uetp-2027-berc-it-professionals",
+      "title": "IT Professional, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "IT & Software",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 3,
+      "salary": null,
+      "description": "Computer science, IT or software graduates with three years of IT experience. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
       "sourceType": "official"
     },
     {
@@ -2218,6 +2379,29 @@
       "sourceType": "official"
     },
     {
+      "id": "uetp-2027-berc-attendants",
+      "title": "Office Attendant, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Matric",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": null,
+      "description": "Office upkeep and support role for matric pass applicants. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
+      "sourceType": "official"
+    },
+    {
       "id": "nts-2026-12-punjab-dtl-pharmacist-analyst",
       "title": "Pharmacist / Analyst",
       "organization": "Health & Population Department, Punjab (Drugs Testing Laboratories)",
@@ -2310,6 +2494,29 @@
       "sourceType": "official"
     },
     {
+      "id": "uetp-2027-berc-research-assistants",
+      "title": "Research Assistant, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 4,
+      "salary": null,
+      "description": "For engineering or architecture graduates with at least one year of experience. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
+      "sourceType": "official"
+    },
+    {
       "id": "nts-2026-12-punjab-cdc-research-associate-phl",
       "title": "Research Associate (Public Health Laboratories)",
       "organization": "Health & Population Department, Punjab (Directorate of Centre for Disease Control & Prevention)",
@@ -2330,6 +2537,29 @@
       "deadline": "2027-01-05",
       "applyUrl": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
       "sourceName": "NTS",
+      "sourceType": "official"
+    },
+    {
+      "id": "uetp-2027-berc-research-associates",
+      "title": "Research Associate, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 2,
+      "salary": null,
+      "description": "For engineering graduates with at least two years of research or technical experience. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
       "sourceType": "official"
     },
     {
@@ -2445,6 +2675,29 @@
       "deadline": "2027-01-04",
       "applyUrl": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Lahore-Pakistan/Territory-Manager---Lahore_R-1193571",
       "sourceName": "Unilever Careers",
+      "sourceType": "official"
+    },
+    {
+      "id": "uetp-2027-berc-trainees",
+      "title": "Trainee, Sustainable Buildings Project",
+      "organization": "University of Engineering & Technology Peshawar",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Khyber Pakhtunkhwa"
+      ],
+      "city": "Peshawar",
+      "field": "Engineering",
+      "jobType": "Trainee Programme",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": null,
+      "description": "Open to fresh engineering or architecture graduates; no experience needed. Project contract of up to 24 months at the Buildings Energy Research Centre; applications by email or post by 2 pm.",
+      "posted": "2026-12-23",
+      "deadline": "2027-01-04",
+      "applyUrl": "https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf",
+      "sourceName": "University of Engineering & Technology Peshawar",
       "sourceType": "official"
     },
     {
@@ -5376,6 +5629,52 @@
       "sourceType": "official"
     },
     {
+      "id": "itu-2027-assistant-professor",
+      "title": "Assistant Professor (BPS-19)",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": 10,
+      "salary": "BPS-19",
+      "description": "Contract faculty posts in business, public policy, computer and software engineering, computer science, AI and data science. A PhD is required; age 25 to 45. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
+      "sourceType": "official"
+    },
+    {
+      "id": "uos-2027-assistant-professor-acad-01",
+      "title": "Assistant Professor (BPS-19), 5 disciplines",
+      "organization": "University of Sahiwal",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Sahiwal",
+      "field": "Education & Teaching",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": 7,
+      "salary": "BPS-19",
+      "description": "Permanent or contract posts in chemistry, physics, psychology, English and statistics. HEC criteria apply; application fee Rs. 2,000.",
+      "posted": null,
+      "deadline": "2027-01-22",
+      "applyUrl": "https://www.uosahiwal.edu.pk/get-img/news/295ae4d2-60df-48af-84bd-0d30dfc7d372.pdf",
+      "sourceName": "University of Sahiwal",
+      "sourceType": "official"
+    },
+    {
       "id": "lums-2026-12-assistant-professor-educational-psychology",
       "title": "Assistant Professor, Educational Psychology",
       "organization": "LUMS (Lahore University of Management Sciences)",
@@ -5396,6 +5695,29 @@
       "deadline": "2027-01-15",
       "applyUrl": "https://hr.lums.edu.pk/node/31481",
       "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
+      "id": "stmu-2027-assistant-professor-obs-gyn",
+      "title": "Assistant Professor, Obstetrics & Gynaecology",
+      "organization": "Shifa Tameer-e-Millat University",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Medical & Health",
+      "jobType": "Job",
+      "education": "Master's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": null,
+      "description": "Faculty post at Shifa College of Medicine. Needs MBBS, FCPS or equivalent, two research articles and two years of teaching experience.",
+      "posted": null,
+      "deadline": "2027-01-07",
+      "applyUrl": "https://stmu.edu.pk/stmu-jobs-portal/",
+      "sourceName": "Shifa Tameer-e-Millat University",
       "sourceType": "official"
     },
     {
@@ -5538,6 +5860,29 @@
       "sourceType": "official"
     },
     {
+      "id": "au-2027-examination-assistant",
+      "title": "Examination Assistant",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Staff post of Examination Assistant at the Air University main campus. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-12",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
       "id": "sbkwu-2026-12-faculty-quetta",
       "title": "Female Faculty (Assistant Professor to Professor)",
       "organization": "Sardar Bahadur Khan Women's University",
@@ -5584,6 +5929,75 @@
       "sourceType": "official"
     },
     {
+      "id": "au-2027-junior-account-officer",
+      "title": "Junior Account Officer (AUCETS)",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Banking & Finance",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Staff post of Junior Account Officer (AUCETS) at the Air University Center for Emerging Technologies and Solutions. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-08",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "itu-2027-lab-engineer",
+      "title": "Lab Engineer",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Engineering",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "Lump sum",
+      "description": "For electrical, computer and software engineering labs. Needs 16 years of education; age 25 to 45. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
+      "sourceType": "official"
+    },
+    {
+      "id": "itu-2027-lab-instructor",
+      "title": "Lab Instructor",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "IT & Software",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "3-5 years",
+      "positions": 4,
+      "salary": "Lump sum",
+      "description": "For computer science, AI and data science labs. Graduates with three years of relevant experience, age 20 to 45. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
+      "sourceType": "official"
+    },
+    {
       "id": "nts-2026-12-punjab-pqcb-law-officer",
       "title": "Law Officer",
       "organization": "Health & Population Department, Punjab (Provincial Quality Control Board)",
@@ -5604,6 +6018,213 @@
       "deadline": "2027-01-05",
       "applyUrl": "https://pshealthpunjab.gov.pk/Home/Jobs",
       "sourceName": "Punjab Health & Population Department",
+      "sourceType": "official"
+    },
+    {
+      "id": "itu-2027-lecturer",
+      "title": "Lecturer / Teaching Fellow (BPS-18)",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": 9,
+      "salary": "BPS-18 or lump sum",
+      "description": "Contract posts in business, computer and software engineering, computer science, AI and data science. HEC lecturer criteria apply; age 21 to 45. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-accounting",
+      "title": "Lecturer, Accounting",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Banking & Finance",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Accounting at the H-11 campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-artificial-intelligence",
+      "title": "Lecturer, Artificial Intelligence",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Artificial Intelligence at the main campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-07",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-aviation-management",
+      "title": "Lecturer, Aviation Management",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Business & Management",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Aviation Management at the H-11 campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-data-science",
+      "title": "Lecturer, Data Science",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Data Science at the main campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-07",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-finance",
+      "title": "Lecturer, Finance",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Banking & Finance",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Finance at the H-11 campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-fintech",
+      "title": "Lecturer, Fintech",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Banking & Finance",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Fintech at the H-11 campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-lecturer-software-engineering",
+      "title": "Lecturer, Software Engineering",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "IT & Software",
+      "jobType": "Job",
+      "education": "MPhil / PhD",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Lecturer post in Software Engineering at the main campus of Air University. Lecturer posts normally need an MS or MPhil. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-07",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "itu-2027-office-assistant",
+      "title": "Office Assistant (BPS-16)",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": 1,
+      "salary": "BPS-16",
+      "description": "Graduates with two years of experience, age 20 to 45. Application fee Rs. 1,000. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
       "sourceType": "official"
     },
     {
@@ -5630,6 +6251,29 @@
       "sourceType": "official"
     },
     {
+      "id": "itu-2027-program-officer",
+      "title": "Program Officer (BPS-17)",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Admin & Clerical",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 2,
+      "salary": "BPS-17",
+      "description": "Needs a degree after 16 years of education; age 25 to 45. Application fee Rs. 1,500. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
+      "sourceType": "official"
+    },
+    {
       "id": "lums-2026-12-programme-coordination-associate-law",
       "title": "Programme Coordination Associate (Law School)",
       "organization": "LUMS (Lahore University of Management Sciences)",
@@ -5650,6 +6294,98 @@
       "deadline": "2027-01-11",
       "applyUrl": "https://careers.lums.edu.pk/application/job.php?JOB_POSTING_ID=pOTCaD141hAw-7pBoGUgc_aSTyODhROi7outZxuF2lA",
       "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
+      "id": "stmu-2027-radiographer",
+      "title": "Radiographer",
+      "organization": "Shifa Tameer-e-Millat University",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Medical & Health",
+      "jobType": "Job",
+      "education": "Diploma",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": "Scale 4",
+      "description": "At Shifa College of Dentistry. Matric with a radiography diploma and two years of experience, age 20 to 40.",
+      "posted": null,
+      "deadline": "2027-01-05",
+      "applyUrl": "https://stmu.edu.pk/stmu-jobs-portal/",
+      "sourceName": "Shifa Tameer-e-Millat University",
+      "sourceType": "official"
+    },
+    {
+      "id": "stmu-2027-receptionist",
+      "title": "Receptionist, University Health Centre",
+      "organization": "Shifa Tameer-e-Millat University",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "1-2 years",
+      "positions": null,
+      "salary": "Scale 5",
+      "description": "For graduates (second division) with two years of experience, age 20 to 35.",
+      "posted": null,
+      "deadline": "2027-01-13",
+      "applyUrl": "https://stmu.edu.pk/stmu-jobs-portal/",
+      "sourceName": "Shifa Tameer-e-Millat University",
+      "sourceType": "official"
+    },
+    {
+      "id": "au-2027-registration-assistant-main",
+      "title": "Registration Assistant",
+      "organization": "Air University",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Admin & Clerical",
+      "jobType": "Job",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Staff post of Registration Assistant at the Air University main campus. Full eligibility is shown on the university job portal after signing in.",
+      "posted": null,
+      "deadline": "2027-01-12",
+      "applyUrl": "https://portals.au.edu.pk/jobs/Home/JobListing",
+      "sourceName": "Air University",
+      "sourceType": "official"
+    },
+    {
+      "id": "itu-2027-research-associate",
+      "title": "Research Associate, Funded Project",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Science & Research",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": 4,
+      "salary": "Lump sum",
+      "description": "For graduates (16 years) in computer science, IT, software or electrical engineering or technology management with coding skills. Relevant experience is preferred; age limit 45. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
       "sourceType": "official"
     },
     {
@@ -5745,6 +6481,29 @@
       "sourceType": "official"
     },
     {
+      "id": "stmu-2027-senior-registrar-periodontology",
+      "title": "Senior Registrar, Periodontology",
+      "organization": "Shifa Tameer-e-Millat University",
+      "recruiter": null,
+      "sector": "Private",
+      "provinces": [
+        "Islamabad"
+      ],
+      "city": "Islamabad",
+      "field": "Medical & Health",
+      "jobType": "Job",
+      "education": "Master's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Faculty post at Shifa College of Dentistry. Needs BDS plus a PM&DC level 3 specialist qualification.",
+      "posted": null,
+      "deadline": "2027-01-09",
+      "applyUrl": "https://stmu.edu.pk/stmu-jobs-portal/",
+      "sourceName": "Shifa Tameer-e-Millat University",
+      "sourceType": "official"
+    },
+    {
       "id": "careem-software-engineer-i-backend-nextgen",
       "title": "Software Engineer I - Backend (NextGen Engineering)",
       "organization": "Careem",
@@ -5789,6 +6548,29 @@
       "deadline": "2027-01-07",
       "applyUrl": "https://careers.lums.edu.pk/application/job.php?JOB_POSTING_ID=dx4m8M_egVbQ323nRpbYpX2Prw5Xb_iO63sUgShf8pI",
       "sourceName": "LUMS (Lahore University of Management Sciences)",
+      "sourceType": "official"
+    },
+    {
+      "id": "itu-2027-teaching-assistant",
+      "title": "Teaching Assistant",
+      "organization": "Information Technology University of the Punjab",
+      "recruiter": null,
+      "sector": "Government",
+      "provinces": [
+        "Punjab"
+      ],
+      "city": "Lahore",
+      "field": "Education & Teaching",
+      "jobType": "Contract",
+      "education": "Bachelor's",
+      "experience": "Fresh",
+      "positions": null,
+      "salary": null,
+      "description": "Several posts across business, humanities, engineering and sciences. Needs a degree after 16 years of education. Apply online, then send the printed application with documents.",
+      "posted": null,
+      "deadline": "2027-01-11",
+      "applyUrl": "https://itu.edu.pk/wp-content/uploads/2026/12/Teaching-Non-Teaching-Opportunities.pdf",
+      "sourceName": "Information Technology University of the Punjab",
       "sourceType": "official"
     },
     {
