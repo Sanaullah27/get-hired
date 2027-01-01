@@ -71,7 +71,6 @@ a{color:inherit}
 .an:empty{display:none}
 .by .pill .an,.dock .an{display:inline-block;min-width:21px;padding:0 5px;border-radius:6px;background:var(--mint);color:var(--green);font-size:13px;line-height:21px;text-align:center}
 .by .pill .an:empty,.dock .an:empty{display:none}
-.fitacts{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:9px}
 #fitBell[aria-pressed=true],#alertBtn[aria-pressed=true]{background:var(--tint);color:var(--leaf);border-color:var(--leaf)}
 .alertbar{display:flex;align-items:center;justify-content:space-between;gap:10px 18px;margin-top:14px;padding:11px 12px 11px 20px;border-radius:12px;background:var(--tint)}
 .alertbar[hidden]{display:none}
@@ -161,20 +160,7 @@ h1{font-weight:700;font-size:clamp(44px,6.4vw,86px);line-height:1;letter-spacing
 .f1{right:calc(100% - 20px);top:128px}.f2{right:calc(100% + 6px);top:200px}
 .f2 b{color:var(--red)}
 
-/* ---------- the sentence ---------- */
-.me{padding-block:clamp(40px,6vw,84px) clamp(36px,5vw,68px)}
-.me .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px clamp(28px,6vw,96px);align-items:end}
-.say{font:600 clamp(27px,3.9vw,50px)/1.38 var(--serif);letter-spacing:-.012em;margin:0;font-variant-numeric:lining-nums}
-.say span{white-space:nowrap}
-.say{position:relative}
-.ruler{position:absolute;left:0;top:0;visibility:hidden;white-space:pre}
-.say select{appearance:none;border:0;border-bottom:3px solid var(--mint);border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1.500 1.500 4.500 4.500 4.500-4.500' fill='none' stroke='%230a6b38' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right .06em center/.42em no-repeat;color:var(--leaf);font:inherit;letter-spacing:inherit;line-height:1.2;padding:0 .62em 0 0;max-width:100%;cursor:pointer;text-overflow:ellipsis;transition:background-color .2s}
-.say select:hover{background-color:var(--tint)}
-.say option{font:500 16px var(--sans);color:var(--ink)}
-.fit{text-align:right}
-.fit b{display:block;font:700 clamp(84px,11vw,150px)/.82 var(--serif);letter-spacing:-.04em;color:var(--green);font-variant-numeric:lining-nums tabular-nums}
-.fit span{display:block;font-weight:600;font-size:17px;margin:14px 0 14px}
-.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(26px,3.5vw,44px)}
+/* ---------- small job cards ---------- */
 .pick .leaf{align-self:center}
 .pick{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;align-items:center;text-align:left;border:0;border-radius:14px;padding:18px;background:var(--gov);line-height:1.4;transition:transform .35s var(--out),box-shadow .35s}
 .pick.p{background:var(--priv)}
@@ -231,7 +217,6 @@ legend{font-weight:700;font-size:15px;padding:0 0 4px}
 .panel :focus-visible{outline-color:#fff}
 .close{display:none}
 #whereLow .where{padding-bottom:72px}
-.me{background:var(--tint)}
 @media (min-width:1240px){
   main{grid-template-columns:250px minmax(0,1fr) 236px;gap:28px}
   .where{margin:0 -6px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;scrollbar-width:none;padding:6px}
@@ -373,7 +358,6 @@ footer :focus-visible{outline-color:#fff}
 @media (min-width:721px) and (max-width:1180px){.place:not([data-place=all]) .cap{flex-direction:column-reverse;align-items:flex-start;gap:4px}}
 @media (max-width:1020px){
   .places{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .picks{grid-template-columns:minmax(0,1fr)}
   .board{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:920px){
@@ -403,7 +387,7 @@ footer :focus-visible{outline-color:#fff}
   .close button{width:100%;height:54px;border:0;border-radius:10px;background:var(--mint);color:var(--green);font-weight:700;font-size:17px}
   .bar{position:static;border:0;padding:0 0 2px;flex-wrap:nowrap}
   .quick{position:sticky;top:0;z-index:4;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;background:#fff;margin-inline:calc(-1*max(5vw,18px));padding:10px max(5vw,18px)}
-  .quick::-webkit-scrollbar,.picks::-webkit-scrollbar{display:none}
+  .quick::-webkit-scrollbar{display:none}
   .quick button{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 15px;border:1.5px solid #a9c6b4;border-radius:10px;background:#fff;font-weight:600;font-size:15px;white-space:nowrap}
   .quick select{flex:none;appearance:none;min-height:44px;max-width:210px;padding:0 36px 0 15px;border:1.5px solid #a9c6b4;border-radius:10px;font-weight:600;font-size:15px;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5' fill='none' stroke='%230a6b38' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center/12px}
   .quick select.on{border:2px solid var(--green);background-color:#dff1e6}
@@ -432,9 +416,6 @@ footer :focus-visible{outline-color:#fff}
   .sky{display:none}
   .by{gap:8px}
   .by .feed{display:none}
-  .me .top{grid-template-columns:minmax(0,1fr)}
-  .fit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;align-items:center;text-align:left}
-  .fit b{font-size:84px;grid-row:1/3}.fit span{margin:0;font-size:18px}.fitacts{justify-content:flex-start}.fit .go,.fit .btn{padding-inline:13px}
   .bellpill.pill{display:none}
   .alertbar{margin:4px 0 14px;padding:10px 10px 10px 15px;font-size:15px}
   #alerts{width:100vw;max-width:none;margin:auto 0 0;border-radius:18px 18px 0 0;padding:14px 18px calc(26px + env(safe-area-inset-bottom,0px))}
@@ -442,8 +423,6 @@ footer :focus-visible{outline-color:#fff}
   .place,.place[data-place=all]{grid-area:auto;aspect-ratio:1/1.08}
   .place .cap,.place[data-place=all] .cap{flex-direction:column-reverse;align-items:flex-start;justify-content:flex-start;gap:3px;padding:9px 10px}
   .place b,.place[data-place=all] b{font-size:14px}.place i,.place[data-place=all] i{font-size:22px}
-  .picks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:10px;margin-inline:calc(-1*max(5vw,18px));padding:4px max(5vw,18px) 8px;scroll-padding-inline:max(5vw,18px)}
-  .picks .pick{flex:0 0 86%;scroll-snap-align:start}
   .mail{--big:1.25}
   .bar{flex-wrap:wrap}.bar h2{font-size:27px;flex:1 1 auto}
   .tools select{height:44px;border:0;padding:0 2px;color:var(--leaf);text-align:right;max-width:168px}
@@ -587,17 +566,6 @@ footer :focus-visible{outline-color:#fff}
   </section>
 </main></div>
 <div class="band"><div class="inner" id="whereLow"></div></div>
-
-<section class="me band" aria-labelledby="meH">
-  <div class="inner">
-    <h2 class="sr" id="meH">Find jobs that fit you</h2>
-    <div class="top">
-      <p class="say">I have <span><select id="mEdu" aria-label="Your education"></select></span> and <span><select id="mExp" aria-label="Your experience"></select>.</span> I want <span><select id="mSec" aria-label="Government or private"></select></span> in <span><select id="mField" aria-label="Field"></select>,</span> <span><select id="mProv" aria-label="Province"></select>.</span></p>
-      <div class="fit"><b id="fitN">0</b><span id="fitT" aria-live="polite">jobs fit you</span><div class="fitacts"><button class="go" id="fitGo" type="button">Show them all</button><button class="btn" id="fitBell" type="button"></button></div></div>
-    </div>
-    <div class="picks" id="picks"></div>
-  </div>
-</section>
 
 <footer class="band">
   <div class="inner">
@@ -1019,53 +987,8 @@ function celebrate(j) {
 }
 $('getPoster').addEventListener('click', () => $('poster').toBlob(b => { download(b, 'i-got-hired.png'); toast('Picture saved'); }));
 
-/* ---------- the sentence ---------- */
-const ME = { mEdu: 'edu', mExp: 'exp', mSec: 'sec', mField: 'field', mProv: 'prov' };
-function buildMe() {
-  const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`, had = store.get('me', {});
-  const EN = { Matric: 'Matric', Intermediate: 'Intermediate', Diploma: 'a diploma', "Bachelor's": 'a Bachelor’s degree', "Master's": 'a Master’s degree', 'MPhil / PhD': 'an MPhil or PhD' };
-  const XN = { Fresh: 'no experience', '1-2 years': '1–2 years of experience', '3-5 years': '3–5 years of experience', '5+ years': 'over 5 years of experience' };
-  $('mEdu').innerHTML = EDU.map(v => opt(v, EN[v])).join('');
-  $('mExp').innerHTML = EXP.map(v => opt(v, XN[v])).join('');
-  $('mSec').innerHTML = opt('', 'any job') + opt('Government', 'a government job') + opt('Private', 'a private job') + opt('intern', 'an internship');
-  $('mField').innerHTML = opt('', 'any field') + [...new Set(jobs.map(j => j.field))].sort().map(v => opt(v, v)).join('');
-  $('mProv').innerHTML = opt('', 'anywhere in Pakistan') + PROVS.map(v => opt(v, 'in ' + v)).join('');
-  $('mEdu').value = "Bachelor's";
-  for (const id in ME) { if (had[ME[id]] !== undefined) $(id).value = had[ME[id]]; if ($(id).selectedIndex < 0) $(id).selectedIndex = 0; $(id).addEventListener('change', () => { store.set('me', Object.fromEntries(Object.keys(ME).map(x => [ME[x], $(x).value]))); paintMe(true); }); }
-  document.fonts?.ready.then(fitSelects); addEventListener('resize', fitSelects);
-}
-const ruler = document.createElement('span'); ruler.className = 'ruler'; ruler.setAttribute('aria-hidden', 'true'); document.querySelector('.say').append(ruler);
-function fitSelects() {
-  for (const id in ME) {
-    const s = $(id);
-    ruler.textContent = s.selectedOptions[0].text;
-    s.style.width = Math.ceil(ruler.offsetWidth + parseFloat(getComputedStyle(s).fontSize) * .66) + 'px';
-  }
-  ruler.textContent = '';
-}
-function fits(j) {
-  const sec = $('mSec').value, f = $('mField').value, p = $('mProv').value;
-  return EDU.indexOf(j.education) <= EDU.indexOf($('mEdu').value) && EXP.indexOf(j.experience) <= EXP.indexOf($('mExp').value)
-    && (!sec || (sec === 'intern' ? EARLY.includes(j.jobType) : j.sector === sec)) && (!f || j.field === f) && (!p || anywhere(j) || j.provinces.includes(p));
-}
-function paintMe(animate) {
-  const e = $('mEdu').value, x = $('mExp').value;
-  const list = jobs.filter(fits).sort((a, b) => (b.education === e) - (a.education === e) || (b.experience === x) - (a.experience === x) || (b.sourceType === 'official') - (a.sourceType === 'official') || newest(a, b));
-  roll($('fitN'), list.length);
-  $('fitT').textContent = list.length === 1 ? 'job fits you' : 'jobs fit you';
-  $('fitGo').hidden = !list.length;
-  // Three different employers, so the shortlist does not repeat itself.
-  const top = [], seen = new Set();
-  for (const j of list) if (top.length < 3 && !seen.has(j.organization)) { seen.add(j.organization); top.push(j); }
-  $('picks').innerHTML = top.length ? top.map((j, i) => pick(j, animate ? i : 99)).join('') : '<p style="margin:0">Nothing open fits that exactly today. Set an alert, or try any field or anywhere in Pakistan.</p>';
-  fitSelects(); paintBells();
-}
-function fromSentence() {
-  const s = $('mSec').value, one = v => v ? [v] : [];
-  return { q: '', sector: one(s === 'intern' ? '' : s), jobType: s === 'intern' ? EARLY : [], field: one($('mField').value), education: EDU.slice(0, EDU.indexOf($('mEdu').value) + 1), experience: EXP.slice(0, EXP.indexOf($('mExp').value) + 1), provinces: one($('mProv').value) };
-}
+/* ---------- set every filter at once ---------- */
 function apply(f) { reset(); GROUPS.forEach(g => state[g.key] = new Set(f[g.key])); state.q = $('q').value = f.q || ''; }
-$('fitGo').addEventListener('click', () => { apply(fromSentence()); update(); goTo('jobs'); });
 
 /* ---------- alerts ---------- */
 // An alert is a set of filters plus the matching jobs already seen. Anything that matches and is not on that list is new.
@@ -1114,12 +1037,10 @@ function paintAlerts() {
 }
 function paintBells() {
   const bell = (el, f, off) => { const on = hasAlert(f); el.setAttribute('aria-pressed', on); el.innerHTML = BELL + (on ? 'Alert is on' : off); };
-  bell($('fitBell'), fromSentence(), 'Alert me');
   const f = fromFilters(), some = f.q || GROUPS.some(g => f[g.key].length);
   $('alertBar').hidden = !some;
   if (some) { bell($('alertBtn'), f, 'Alert me'); $('alertT').textContent = hasAlert(f) ? 'You will see new matches when you come back.' : 'Want to know when new jobs match this?'; }
 }
-$('fitBell').addEventListener('click', () => addAlert(fromSentence()));
 $('alertBtn').addEventListener('click', () => addAlert(fromFilters()));
 $('news').addEventListener('click', () => { const w = alerts.filter(a => newFor(a).length); w.length === 1 ? seeAlert(w[0].id) : openAlerts(); });
 $('alerts').addEventListener('click', e => {
@@ -1348,7 +1269,7 @@ try {
   $('factFresh').firstChild.textContent = jobs.filter(j => j.experience === 'Fresh').length;
   $('factSoon').firstChild.textContent = jobs.filter(j => j.deadline && dayDiff(j.deadline, today) <= 7).length;
   if ($('factSoon').firstChild.textContent === '0') $('factSoon').hidden = true;
-  buildMe(); paintMe(); paintMine(); paintAlerts();
+  paintMine(); paintAlerts();
   letter.pool = jobs.filter(j => j.experience === 'Fresh' && j.city && short(j.title).length < 32 && !/[\/,]/.test(j.title + j.city)).sort((a, b) => (b.deadline || '9').localeCompare(a.deadline || '9')).filter((j, i, l) => l.findIndex(x => short(x.title) === short(j.title)) === i).slice(0, 12);
   if (!letter.pool.length) letter.pool = jobs.slice(0, 6);
   if (letter.pool.length) write(letter.pool[0], 1900); else $('letterJob').hidden = true;
